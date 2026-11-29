@@ -4,7 +4,11 @@
 Usage: python3 tools/make_post.py POST.json
 POST.json: {"slug", "title", "date" (YYYY-MM-DD), "dek" (one-line summary), "sections": [{"h": "heading or empty", "p": ["paragraph", ...]}],
             "sources": [{"title", "url"}], "image": "repo path of the cover PNG (also the list thumbnail)",
-            "figures": [{"image": "repo path", "after": section index, "alt": "text"}]  (2 to 3 images per post in total)}
+            "figures": [{"image": "repo path", "after": section index, "alt": "text"}]  (2 to 3 images per post in total),
+            "photo": {"image": "repo path of a 1600x900 JPG", "alt": "what the scene shows", "credit": "photographer", "credit_url": "photo page"}}
+Every post needs a real photo as cover (Unsplash or Pixabay free license, chosen for the topic, never stock cliches like bull vs bear,
+handshakes or cash). With a photo, the chart in "image" moves into the body after the first section, and the photo becomes the cover,
+the list thumbnail and the share image.
 Paragraph text may hold links: [text](/blog/slug/) or [text](https://...). Each post ends with 3 related posts (internal links).
 Writes site/blog/<slug>/index.html, rebuilds site/blog/index.html from site/blog/posts.json and adds both to server/manifest.json
 (the server pulls them within the hour). Prints {"url"}.
@@ -39,6 +43,7 @@ header{{border-bottom:1px solid var(--line)}}.nav{{display:flex;align-items:cent
 h1,h2{{font-family:Unbounded,sans-serif;letter-spacing:-.03em}}h1{{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:48px 0 12px}}
 h2{{font-size:22px;margin:36px 0 10px}}.meta{{color:var(--muted);font-size:15px;margin-bottom:28px}}.dek{{font-size:20px;color:#ddd}}
 img.cover{{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:8px 0 12px}}
+figure.photo{{margin:8px 0 18px}}figure.photo img{{aspect-ratio:16/9;object-fit:cover}}figcaption{{color:var(--muted);font-size:13px;margin-top:6px}}figcaption a{{color:var(--muted)}}
 .src{{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:15px;color:var(--muted)}}.src li{{margin:4px 0}}
 .tg{{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:36px 0}}
 .tg a.b{{background:var(--tg);color:#fff;border-radius:999px;padding:10px 18px;font-weight:600}}
@@ -78,9 +83,14 @@ def post_page(p, posts=()):
     canon = f"{SITE}/blog/{p['slug']}/"
     og = f'<meta property="og:image" content="{SITE}/{e(p["image_url"])}">' if p.get('image_url') else ''
     out = [HEAD.format(title=e(p['title']), desc=e(p['dek']), canon=canon, ogimg=og)]
-    out.append(f"<article><h1>{e(p['title'])}</h1><div class=\"meta\">{nice(p['date'])} · Wendling FX</div><p class=\"dek\">{e(p['dek'])}</p>")
-    if p.get('image_url'): out.append(f'<img class="cover" src="/{e(p["image_url"])}" alt="{e(p.get("image_alt", p["title"]))}">')
+    out.append(f"<article><h1>{e(p['title'])}</h1><div class=\"meta\">{nice(p['date'])} · By Lucas Wendling</div><p class=\"dek\">{e(p['dek'])}</p>")
     figs = {}
+    ph = p.get('photo')
+    if ph:
+        cr = f'Photo: <a href="{e(ph["credit_url"])}" rel="nofollow noopener">{e(ph["credit"])}</a> / Unsplash' if ph.get('credit') else ''
+        out.append(f'<figure class="photo"><img src="/{e(ph["image_url"])}" alt="{e(ph.get("alt", p["title"]))}"><figcaption>{cr}</figcaption></figure>')
+        if p.get('chart_url'): figs.setdefault(0, []).append({'image_url': p['chart_url'], 'alt': p.get('image_alt', p['title'])})
+    elif p.get('image_url'): out.append(f'<img class="cover" src="/{e(p["image_url"])}" alt="{e(p.get("image_alt", p["title"]))}">')
     for f in p.get('figures', []): figs.setdefault(f['after'], []).append(f)
     for i, s in enumerate(p['sections']):
         if s.get('h'): out.append(f"<h2>{e(s['h'])}</h2>")
@@ -113,6 +123,11 @@ def main():
     if p.get('image'):
         name = os.path.basename(p['image']); p['image_url'] = f"blog/{p['slug']}/{name}"
         man[p['image']] = p['image_url']
+    if p.get('photo'):
+        ph = p['photo']; ph['image_url'] = f"blog/{p['slug']}/{os.path.basename(ph['image'])}"; man[ph['image']] = ph['image_url']
+        if p.get('image_url'): p['chart_url'] = p['image_url']
+        p['image_url'] = ph['image_url']
+    else: print('WARNING: no cover photo', file=sys.stderr)
     for f in p.get('figures', []):
         f['image_url'] = f"blog/{p['slug']}/{os.path.basename(f['image'])}"; man[f['image']] = f['image_url']
     if len(p.get('figures', [])) + (1 if p.get('image') else 0) < 2: print('WARNING: fewer than 2 images', file=sys.stderr)

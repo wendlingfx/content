@@ -60,5 +60,13 @@
    "image_url": "blog/how-to-size-a-trade-with-the-fusion-calculators/breakeven.png"
   }
  ],
- "image_url": "blog/how-to-size-a-trade-with-the-fusion-calculators/chart.png"
+ "image_url": "blog/how-to-size-a-trade-with-the-fusion-calculators/photo.jpg",
+ "photo": {
+  "image": "site/blog/how-to-size-a-trade-with-the-fusion-calculators/photo.jpg",
+  "alt": "A calculator and a notebook on a desk in front of a price chart",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/LNnmSumlwO4",
+  "image_url": "blog/how-to-size-a-trade-with-the-fusion-calculators/photo.jpg"
+ },
+ "chart_url": "blog/how-to-size-a-trade-with-the-fusion-calculators/chart.png"
 }

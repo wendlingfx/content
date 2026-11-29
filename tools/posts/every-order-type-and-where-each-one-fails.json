@@ -61,5 +61,13 @@
    "image_url": "blog/every-order-type-and-where-each-one-fails/goal.png"
   }
  ],
- "image_url": "blog/every-order-type-and-where-each-one-fails/chart.png"
+ "image_url": "blog/every-order-type-and-where-each-one-fails/photo.jpg",
+ "photo": {
+  "image": "site/blog/every-order-type-and-where-each-one-fails/photo.jpg",
+  "alt": "Candlestick charts on a tablet and a monitor in a dim room",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/tFecc1boKYc",
+  "image_url": "blog/every-order-type-and-where-each-one-fails/photo.jpg"
+ },
+ "chart_url": "blog/every-order-type-and-where-each-one-fails/chart.png"
 }

@@ -116,5 +116,13 @@
    "image_url": "blog/week-in-markets-2026-11-27/range.png"
   }
  ],
- "image_url": "blog/week-in-markets-2026-11-27/week.png"
+ "image_url": "blog/week-in-markets-2026-11-27/photo.jpg",
+ "photo": {
+  "image": "site/blog/week-in-markets-2026-11-27/photo.jpg",
+  "alt": "The New York financial district skyline from the Hudson River",
+  "credit": "Sherzod Max",
+  "credit_url": "https://unsplash.com/photos/129EQ55LQHA",
+  "image_url": "blog/week-in-markets-2026-11-27/photo.jpg"
+ },
+ "chart_url": "blog/week-in-markets-2026-11-27/week.png"
 }

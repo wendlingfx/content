@@ -116,5 +116,13 @@
    "image_url": "blog/week-in-markets-2026-11-20/range.png"
   }
  ],
- "image_url": "blog/week-in-markets-2026-11-20/week.png"
+ "image_url": "blog/week-in-markets-2026-11-20/photo.jpg",
+ "photo": {
+  "image": "site/blog/week-in-markets-2026-11-20/photo.jpg",
+  "alt": "Lower Manhattan at night, seen from the water",
+  "credit": "Raphael Assouline",
+  "credit_url": "https://unsplash.com/photos/ACiCEJ0djhM",
+  "image_url": "blog/week-in-markets-2026-11-20/photo.jpg"
+ },
+ "chart_url": "blog/week-in-markets-2026-11-20/week.png"
 }

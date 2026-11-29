@@ -87,5 +87,13 @@
    "url": "https://wendlingfx.com/data/market.json"
   }
  ],
- "image_url": "blog/a-trading-plan-that-survives-volatility/chart.png"
+ "image_url": "blog/a-trading-plan-that-survives-volatility/photo.jpg",
+ "photo": {
+  "image": "site/blog/a-trading-plan-that-survives-volatility/photo.jpg",
+  "alt": "A notebook open next to a laptop on a work desk",
+  "credit": "Carter Hightower",
+  "credit_url": "https://unsplash.com/photos/4GD9RphwnZA",
+  "image_url": "blog/a-trading-plan-that-survives-volatility/photo.jpg"
+ },
+ "chart_url": "blog/a-trading-plan-that-survives-volatility/chart.png"
 }

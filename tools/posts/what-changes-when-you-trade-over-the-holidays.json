@@ -59,5 +59,13 @@
    "image_url": "blog/what-changes-when-you-trade-over-the-holidays/adjust.png"
   }
  ],
- "image_url": "blog/what-changes-when-you-trade-over-the-holidays/chart.png"
+ "image_url": "blog/what-changes-when-you-trade-over-the-holidays/photo.jpg",
+ "photo": {
+  "image": "site/blog/what-changes-when-you-trade-over-the-holidays/photo.jpg",
+  "alt": "A taxi on a street lit with Christmas lights in December",
+  "credit": "Marquise de Photographie",
+  "credit_url": "https://unsplash.com/photos/_VFWw9nGncE",
+  "image_url": "blog/what-changes-when-you-trade-over-the-holidays/photo.jpg"
+ },
+ "chart_url": "blog/what-changes-when-you-trade-over-the-holidays/chart.png"
 }

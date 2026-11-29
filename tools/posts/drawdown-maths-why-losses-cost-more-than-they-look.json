@@ -61,5 +61,13 @@
    "image_url": "blog/drawdown-maths-why-losses-cost-more-than-they-look/risk-limit.png"
   }
  ],
- "image_url": "blog/drawdown-maths-why-losses-cost-more-than-they-look/chart.png"
+ "image_url": "blog/drawdown-maths-why-losses-cost-more-than-they-look/photo.jpg",
+ "photo": {
+  "image": "site/blog/drawdown-maths-why-losses-cost-more-than-they-look/photo.jpg",
+  "alt": "A man taking notes in a notebook beside his laptop",
+  "credit": "Vitaly Gariev",
+  "credit_url": "https://unsplash.com/photos/Jeg0c4gnpOM",
+  "image_url": "blog/drawdown-maths-why-losses-cost-more-than-they-look/photo.jpg"
+ },
+ "chart_url": "blog/drawdown-maths-why-losses-cost-more-than-they-look/chart.png"
 }

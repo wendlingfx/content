@@ -43,5 +43,13 @@
    "image_url": "blog/five-free-tools-to-follow-the-markets/routine.png"
   }
  ],
- "image_url": "blog/five-free-tools-to-follow-the-markets/chart.png"
+ "image_url": "blog/five-free-tools-to-follow-the-markets/photo.jpg",
+ "photo": {
+  "image": "site/blog/five-free-tools-to-follow-the-markets/photo.jpg",
+  "alt": "Market screens with price charts and a watchlist",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/vKNRKjSNbTo",
+  "image_url": "blog/five-free-tools-to-follow-the-markets/photo.jpg"
+ },
+ "chart_url": "blog/five-free-tools-to-follow-the-markets/chart.png"
 }
