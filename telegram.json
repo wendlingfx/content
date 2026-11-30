@@ -106,5 +106,26 @@
     "due": "2026-11-29T21:00:00Z",
     "type": "text",
     "caption": "Short videos of the account every week on TikTok: https://www.tiktok.com/@wendling.fx"
+  },
+  {
+    "id": "levels-xauusd-2026-11-30",
+    "due": "2026-11-30T11:00:00Z",
+    "type": "photo",
+    "file": "media/levels/wendlingfx-levels-xauusd-2026-11-30.png",
+    "caption": "Gold this week: last week's range 3,427 to 3,690, week open 3,651.\n\nLevels on the chart, not trade signals."
+  },
+  {
+    "id": "levels-eurusd-2026-11-30",
+    "due": "2026-11-30T11:01:00Z",
+    "type": "photo",
+    "file": "media/levels/wendlingfx-levels-eurusd-2026-11-30.png",
+    "caption": "EUR/USD this week: last week's range 1.0881 to 1.1006, week open 1.0940.\n\nLevels on the chart, not trade signals."
+  },
+  {
+    "id": "levels-btcusd-2026-11-30",
+    "due": "2026-11-30T11:02:00Z",
+    "type": "photo",
+    "file": "media/levels/wendlingfx-levels-btcusd-2026-11-30.png",
+    "caption": "Bitcoin this week: last week's range 57,199 to 64,506, week open 59,441.\n\nLevels on the chart, not trade signals."
   }
 ]
