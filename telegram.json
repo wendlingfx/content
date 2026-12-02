@@ -141,5 +141,12 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-month-2026-11-01.png",
     "caption": "November: +195% on the account. 5 trades closed.\n\nVerified record: wendlingfx.com"
+  },
+  {
+    "id": "card-mindset-2026-12-01",
+    "due": "2026-12-02T00:34:10Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-mindset-2026-12-01.png",
+    "caption": "Missing a move costs nothing. Forcing one can cost a lot.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
   }
 ]
