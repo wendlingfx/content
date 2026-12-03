@@ -206,6 +206,7 @@ if (empty($pauseCfg['paused']) && is_file($tgCfgFile) && $balance > 0) {
         if (!$found) { if (time() - $info['at'] > 7 * 86400) $run[$pid]['closed'] = true; continue; }
         $before = $after !== null ? $after - $net : $balance - $net;
         $pc = $before > 0 ? $net * 100 / $before : 0;
+        if (abs($pc) > 15) { $run[$pid]['closed'] = true; $run[$pid]['held'] = round($pc, 2); continue; } // too big for an automatic post: held for a human check
         if ($tgTok !== '' && $info['msg']) $tgsend(['chat_id' => $tgChat, 'reply_to_message_id' => $info['msg'], 'text' => ($pc >= 0 ? "\u{2705} " : '') . $info['name'] . ' ' . $info['side'] . ' closed: ' . ($pc >= 0 ? '+' : '') . number_format($pc, 1) . '% of the account']);
         $run[$pid]['closed'] = true;
     }
@@ -250,19 +251,47 @@ if ($startIso !== '' && (($ctOld['login'] ?? '') !== $want || time() - (int) ($c
         if (isset($dl['_error'])) { $ok = false; break; }
         foreach (($dl['deal'] ?? []) as $dd) $deals[(string) $dd['dealId']] = $dd;
     }
+    // Deposits and withdrawals (balance after each one), so a trade is measured on the balance it was opened with.
+    $cash = [];
+    if ($ok) for ($t0 = $from; $t0 < time() + 60; $t0 += 6 * 86400) {
+        $cf = call($s, 2143, ['ctidTraderAccountId' => $accId, 'fromTimestamp' => $t0 * 1000, 'toTimestamp' => min($t0 + 6 * 86400, time() + 60) * 1000], 2144);
+        if (isset($cf['_error'])) { $cash = null; break; }
+        foreach (($cf['depositWithdraw'] ?? []) as $c) {
+            $cd = (int) ($c['moneyDigits'] ?? $md);
+            $cash[] = [(int) ($c['changeBalanceTimestamp'] ?? 0), (float) ($c['balance'] ?? 0) / (10 ** $cd)];
+        }
+    }
     if ($ok) {
         $symFile2 = __DIR__ . '/ctrader-symbols.json';
         $symN2 = is_file($symFile2) ? (json_decode((string) file_get_contents($symFile2), true) ?: []) : [];
         $byPos = [];
         foreach ($deals as $dd) $byPos[(string) ($dd['positionId'] ?? '')][] = $dd;
-        $trades = [];
+        // From pct_fix_from on (account.json, UTC ISO), each trade is measured on the balance at the moment it opened
+        // (a deposit or withdrawal while it was open no longer inflates or shrinks its %), and trades bigger than
+        // max_lot (manual trades, not copies) stay out of the numbers. Trades closed before that keep their old values.
+        $fixFrom = strtotime((string) ($ov['pct_fix_from'] ?? '')) ?: PHP_INT_MAX;
+        $maxLot = (float) ($ov['max_lot'] ?? 0);
+        $timeline = $cash ?: [];
+        foreach ($deals as $dd) if (!empty($dd['closePositionDetail'])) {
+            $cp = $dd['closePositionDetail']; $timeline[] = [(int) ($dd['executionTimestamp'] ?? 0), (float) ($cp['balance'] ?? 0) / (10 ** (int) ($cp['moneyDigits'] ?? $md))];
+        }
+        usort($timeline, fn($a, $b) => $a[0] <=> $b[0]);
+        $balAt = function (int $ts) use ($timeline): ?float { $b = null; foreach ($timeline as $e) { if ($e[0] >= $ts) break; $b = $e[1]; } return $b; };
+        $lotSize = [];
+        if ($maxLot > 0) {
+            $sids = []; foreach ($deals as $dd) $sids[(int) ($dd['symbolId'] ?? 0)] = true; unset($sids[0]);
+            if ($sids) { $sb = call($s, 2116, ['ctidTraderAccountId' => $accId, 'symbolId' => array_keys($sids)], 2117);
+                foreach (($sb['symbol'] ?? []) as $x) if (!empty($x['lotSize'])) $lotSize[(string) $x['symbolId']] = (float) $x['lotSize']; }
+        }
+        $trades = []; $excluded = [];
         foreach ($byPos as $pid => $ds) {
-            $comm = 0.0; $gross = 0.0; $after = null; $closeTs = 0; $side = ''; $sid = ''; $dg = $md;
+            $comm = 0.0; $gross = 0.0; $after = null; $closeTs = 0; $side = ''; $sid = ''; $dg = $md; $openTs = PHP_INT_MAX; $vol = 0.0;
             foreach ($ds as $dd) {
                 $cp = $dd['closePositionDetail'] ?? null;
                 $dg = (int) ($cp['moneyDigits'] ?? ($dd['moneyDigits'] ?? $md));
                 $comm += (float) ($dd['commission'] ?? 0) / (10 ** $dg);
                 $sid = (string) ($dd['symbolId'] ?? $sid);
+                if (!$cp) { $openTs = min($openTs, (int) ($dd['executionTimestamp'] ?? PHP_INT_MAX)); $vol += (float) ($dd['filledVolume'] ?? ($dd['volume'] ?? 0)); }
                 if ($cp) {
                     $gross += ((float) ($cp['grossProfit'] ?? 0) + (float) ($cp['swap'] ?? 0)) / (10 ** $dg);
                     $ts = (int) ($dd['executionTimestamp'] ?? 0);
@@ -277,11 +306,18 @@ if ($startIso !== '' && (($ctOld['login'] ?? '') !== $want || time() - (int) ($c
                 file_put_contents($symFile2, json_encode($symN2));
             }
             $net = $gross + $comm; $before = $after - $net;
+            $closedIso = gmdate('Y-m-d\TH:i\Z', intdiv($closeTs, 1000)); $flag = '';
+            if (intdiv($closeTs, 1000) >= $fixFrom) {
+                if ($cash !== null && $openTs < PHP_INT_MAX && ($b0 = $balAt($openTs)) !== null && $b0 > 0) $before = $b0;
+                $lots = ($lotSize[$sid] ?? 0) > 0 ? $vol / $lotSize[$sid] : 0;
+                if ($maxLot > 0 && $lots > $maxLot + 1e-9) { $excluded[] = ['closed' => $closedIso, 'symbol' => $symN2[$sid] ?? '', 'lots' => round($lots, 2), 'pid' => $pid, 'why' => 'lot above max_lot']; continue; }
+            }
             $pct = $before > 0 ? round($net * 100 / $before, 2) : 0.0;
-            $trades[] = ['closed' => gmdate('Y-m-d\TH:i\Z', intdiv($closeTs, 1000)), 'symbol' => $symN2[$sid] ?? '', 'side' => $side, 'result' => $pct, 'pct' => $pct, 'pid' => $pid];
+            if (abs($pct) > 15 && intdiv($closeTs, 1000) >= $fixFrom) $flag = 'check';
+            $trades[] = ['closed' => $closedIso, 'symbol' => $symN2[$sid] ?? '', 'side' => $side, 'result' => $pct, 'pct' => $pct, 'pid' => $pid] + ($flag ? ['flag' => $flag] : []);
         }
         usort($trades, fn($a, $b) => strcmp($a['closed'], $b['closed']));
-        file_put_contents($ctFile . '.tmp', json_encode(['login' => $want, 'at' => time(), 'start' => $startIso, 'trades' => $trades]));
+        file_put_contents($ctFile . '.tmp', json_encode(['login' => $want, 'at' => time(), 'start' => $startIso, 'trades' => $trades, 'excluded' => $excluded, 'cash' => $cash !== null]));
         rename($ctFile . '.tmp', $ctFile);
     }
 }

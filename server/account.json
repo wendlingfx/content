@@ -1,6 +1,8 @@
 {
-  "note": "Which trading account the site follows. ctrader_login: cTrader login read by private/ctrader-live.php. myfxbook_id: Myfxbook account id read by private/update-trades.php. start: fresh start, trades closed before it are ignored. No keys here.",
+  "note": "Which trading account the site follows. ctrader_login: cTrader login read by private/ctrader-live.php. myfxbook_id: Myfxbook account id read by private/update-trades.php. start: fresh start, trades closed before it are ignored. No keys here. pct_fix_from: from this moment each trade is measured on the balance when it opened and trades above max_lot (manual, not copies) stay out; earlier trades keep their values.",
   "ctrader_login": "9090243",
   "myfxbook_id": 12335963,
-  "start": "2026-11-27T11:55Z"
+  "start": "2026-11-27T11:55Z",
+  "pct_fix_from": "2026-12-03T13:10Z",
+  "max_lot": 0.1
 }
