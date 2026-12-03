@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invalidation: how to know when a trade is wrong · Wendling FX</title>
+<meta name="description" content="Every trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size.">
+<link rel="canonical" href="https://wendlingfx.com/blog/how-to-know-when-a-trade-is-wrong/">
+<meta property="og:title" content="Invalidation: how to know when a trade is wrong"><meta property="og:description" content="Every trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size."><meta property="og:type" content="article"><meta property="og:image" content="https://wendlingfx.com/blog/how-to-know-when-a-trade-is-wrong/photo.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;700;800&display=swap">
+<style>
+:root{--bg:#0A0A0A;--panel:#141414;--line:#262626;--text:#fff;--muted:#A3A3A3;--lime:#C6FF3D;--tg:#2AABEE}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--lime);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:Unbounded,sans-serif;font-weight:700;font-size:20px;color:var(--text);letter-spacing:-.03em}.brand b{color:var(--lime);font-weight:700}
+.nav a.l{color:var(--muted);font-size:15px}
+h1,h2{font-family:Unbounded,sans-serif;letter-spacing:-.03em}h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:48px 0 12px}
+h2{font-size:22px;margin:36px 0 10px}.meta{color:var(--muted);font-size:15px;margin-bottom:28px}.dek{font-size:20px;color:#ddd}
+img.cover{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:8px 0 12px}
+figure.photo{margin:8px 0 18px}figure.photo img{aspect-ratio:16/9;object-fit:cover}figcaption{color:var(--muted);font-size:13px;margin-top:6px}figcaption a{color:var(--muted)}
+.src{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:15px;color:var(--muted)}.src li{margin:4px 0}
+.tg{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:36px 0}
+.tg a.b{background:var(--tg);color:#fff;border-radius:999px;padding:10px 18px;font-weight:600}
+.list a.post{display:block;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0;color:var(--text)}.list a.post:hover{text-decoration:none;border-color:#3a3a3a}
+.list .d{color:var(--muted);font-size:14px}.list h3{font-family:Unbounded,sans-serif;font-size:19px;margin:6px 0}
+figure{margin:22px 0}figure img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+.list a.post{display:flex;gap:18px;align-items:center}.list a.post img{width:176px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--line);flex:none}
+@media(max-width:560px){.list a.post{flex-direction:column;align-items:flex-start}.list a.post img{width:100%}}
+.rel{margin-top:40px}.rel h2{font-size:18px;margin:0 0 6px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/">wendling<b>fx</b></a><a class="l" href="/blog/">Blog</a></div></header>
+<main class="wrap">
+
+<article><h1>Invalidation: how to know when a trade is wrong</h1><div class="meta">December 3, 2026 · By Lucas Wendling</div><p class="dek">Every trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size.</p>
+<figure class="photo"><img src="/blog/how-to-know-when-a-trade-is-wrong/photo.jpg" alt="An open blank notebook next to pens and a ruler on a dark desk"><figcaption>Photo: <a href="https://unsplash.com/photos/hBdaqrr5Z3k" rel="nofollow noopener">Kelly Sikkema</a> / Unsplash</figcaption></figure>
+<p>Every position is a small forecast that price is more likely to go one way than the other. Forecasts fail all the time. The skill is spotting the moment yours has failed and acting on it, instead of waiting for the market to change its mind.</p>
+<p>That moment is called invalidation. It should be settled before you click, and it can come from price, from a condition or from time.</p>
+<figure><img src="/blog/how-to-know-when-a-trade-is-wrong/chart.png" alt="Three ways a trade idea is proven wrong: by price, by condition and by time" loading="lazy"></figure>
+<h2>What invalidation actually means</h2>
+<p>Invalidation is the specific event that proves the trade idea wrong. A few pips of heat is not it; markets are noisy. It is the point where the reason you entered no longer holds.</p>
+<p>Say you buy because price keeps bouncing off support. If price then closes firmly below it, the thesis is gone. You no longer have a trade with a reason, only a position with a loss.</p>
+<h2>It is not the same as a stop loss</h2>
+<p>The stop loss is the order that closes the position. Invalidation is the reasoning that tells you where that order belongs. They often share a price, but one is a tool and the other is a decision.</p>
+<p>Many new traders place stops by money: risk 50, so the stop goes wherever 50 runs out. The market does not know your balance; it moves around highs, lows and levels. Over the last 27 sessions EUR/USD covered at least 31 pips from high to low every day, 68 on average. A 20 pip stop picked for budget reasons sits well inside that noise.</p>
+<figure><img src="/blog/how-to-know-when-a-trade-is-wrong/fig2.png" alt="Bar chart: EUR/USD daily range in pips over 27 sessions to 2 December 2026, from 31 to 125 pips, average 68, every day above a 20 pip line" loading="lazy"></figure>
+<h2>Find the level first, then size the trade</h2>
+<p>Reverse the order. Mark where the idea is wrong, put the stop just beyond it, then size the position so the loss equals your fixed risk if that level breaks. Structure decides where. Your risk rule decides how much.</p>
+<p>A distant level means a smaller position, a close one a larger one, and the loss stays the same. The arithmetic is in <a href="/blog/how-to-size-a-trade-with-the-fusion-calculators/">how to size a trade</a>, and why that loss must stay small is in <a href="/blog/drawdown-maths-why-losses-cost-more-than-they-look/">drawdown maths</a>.</p>
+<figure><img src="/blog/how-to-know-when-a-trade-is-wrong/fig3.png" alt="Bar chart: EUR/USD position size at 1% risk for stops 15, 30, 45, 60 and 90 pips away, from 0.67 to 0.11 lots" loading="lazy"></figure>
+<h2>Invalidation is not always a price</h2>
+<p>By price: a key level breaks. By condition: you expected a data release to land a certain way or a breakout to hold, and it did not. By time: a momentum trade that drifts sideways for hours has probably expired, even with the level intact.</p>
+<p>Condition and time exits rarely fit a stop order, so they need a written rule and the discipline to act on it by hand.</p>
+<h2>Write it down before you enter</h2>
+<p>Define invalidation while you are calm. Once money is moving, the temptation is to widen the stop or find a new reason to stay. That is how a planned small loss becomes an unplanned large one.</p>
+<p>Before each trade, answer one question: what has to happen for me to know I am wrong? If you cannot answer it, you have a hope, not a trade. Put the answer in your <a href="/blog/a-trading-plan-that-survives-volatility/">trading plan</a> and check that your <a href="/blog/every-order-type-and-where-each-one-fails/">order type</a> can execute it.</p>
+<p>Good traders are wrong often. They lose small because they decided in advance what wrong looks like.</p>
+<h2>What this means if you copy a strategy</h2>
+<p>When you copy, the provider sets the exits, so trade level invalidation is theirs. Check that their history shows it: losses in a consistent range, stops in place, no positions left to run deep against them.</p>
+<p>Your own invalidation sits one level up. Decide in advance what result, such as a maximum drawdown in percent, would tell you the strategy no longer fits you, and write it down before you start. Past results do not guarantee future ones, so the exit rule has to exist before you need it.</p>
+<div class="rel list"><h2>Keep reading</h2><a class="post" href="/blog/week-in-markets-2026-11-27/"><img src="/blog/week-in-markets-2026-11-27/photo.jpg" alt="" loading="lazy"><div><div class="d">November 27, 2026</div><h3>Week in markets: Nvidia lifts stocks, hike bets stay</h3><div class="d">A leadership reversal at Nvidia sparked a rebound in stocks, while hot inflation data kept a December Fed hike on the table.</div></div></a><a class="post" href="/blog/a-trading-plan-that-survives-volatility/"><img src="/blog/a-trading-plan-that-survives-volatility/photo.jpg" alt="" loading="lazy"><div><div class="d">November 26, 2026</div><h3>How to write a trading plan that survives volatility</h3><div class="d">Most plans fail in fast markets because the trader drops them, not because the strategy breaks. Here is how to write one that holds.</div></div></a><a class="post" href="/blog/drawdown-maths-why-losses-cost-more-than-they-look/"><img src="/blog/drawdown-maths-why-losses-cost-more-than-they-look/photo.jpg" alt="" loading="lazy"><div><div class="d">November 23, 2026</div><h3>Drawdown maths: why losses cost more than they look</h3><div class="d">A 50% loss needs a 100% gain to undo. The curve is steeper than most traders feel, and it is the reason position size matters more than entries.</div></div></a></div>
+<div class="tg"><span>Follow the live account for free on Telegram.</span><a class="b" href="https://t.me/wendlingfx">Join on Telegram</a></div>
+<div class="src"><b>Sources</b><ul><li><a href="https://fusionmarkets.com/posts/knowing-when-a-trade-is-wrong" rel="nofollow noopener">Based on: Knowing When a Trade Is Wrong: A Guide to Invalidation (Fusion Markets)</a></li><li><a href="https://wendlingfx.com/data/market.json" rel="nofollow noopener">Wendling FX market data: EUR/USD daily high and low, 27 sessions from 26 October to 2 December 2026</a></li></ul></div>
+</article></main>
+<footer><div class="wrap">Educational content, not financial advice. Trading on margin is high risk. <a href="/">wendlingfx.com</a></div></footer>
+</body></html>

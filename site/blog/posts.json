@@ -54,5 +54,12 @@
     "date": "2026-11-23",
     "dek": "Spreads do not necessarily widen in December. The real risks are thin liquidity and longer gaps.",
     "image_url": "blog/what-changes-when-you-trade-over-the-holidays/photo.jpg"
+  },
+  {
+    "slug": "how-to-know-when-a-trade-is-wrong",
+    "title": "Invalidation: how to know when a trade is wrong",
+    "date": "2026-12-03",
+    "dek": "Every trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size.",
+    "image_url": "blog/how-to-know-when-a-trade-is-wrong/photo.jpg"
   }
 ]

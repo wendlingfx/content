@@ -1,0 +1,93 @@
+{
+ "slug": "how-to-know-when-a-trade-is-wrong",
+ "title": "Invalidation: how to know when a trade is wrong",
+ "date": "2026-12-03",
+ "dek": "Every trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size.",
+ "image": "site/blog/how-to-know-when-a-trade-is-wrong/chart.png",
+ "image_alt": "Three ways a trade idea is proven wrong: by price, by condition and by time",
+ "figures": [
+  {
+   "image": "site/blog/how-to-know-when-a-trade-is-wrong/fig2.png",
+   "after": 2,
+   "alt": "Bar chart: EUR/USD daily range in pips over 27 sessions to 2 December 2026, from 31 to 125 pips, average 68, every day above a 20 pip line",
+   "image_url": "blog/how-to-know-when-a-trade-is-wrong/fig2.png"
+  },
+  {
+   "image": "site/blog/how-to-know-when-a-trade-is-wrong/fig3.png",
+   "after": 3,
+   "alt": "Bar chart: EUR/USD position size at 1% risk for stops 15, 30, 45, 60 and 90 pips away, from 0.67 to 0.11 lots",
+   "image_url": "blog/how-to-know-when-a-trade-is-wrong/fig3.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/how-to-know-when-a-trade-is-wrong/photo.jpg",
+  "alt": "An open blank notebook next to pens and a ruler on a dark desk",
+  "credit": "Kelly Sikkema",
+  "credit_url": "https://unsplash.com/photos/hBdaqrr5Z3k",
+  "image_url": "blog/how-to-know-when-a-trade-is-wrong/photo.jpg"
+ },
+ "sections": [
+  {
+   "h": "",
+   "p": [
+    "Every position is a small forecast that price is more likely to go one way than the other. Forecasts fail all the time. The skill is spotting the moment yours has failed and acting on it, instead of waiting for the market to change its mind.",
+    "That moment is called invalidation. It should be settled before you click, and it can come from price, from a condition or from time."
+   ]
+  },
+  {
+   "h": "What invalidation actually means",
+   "p": [
+    "Invalidation is the specific event that proves the trade idea wrong. A few pips of heat is not it; markets are noisy. It is the point where the reason you entered no longer holds.",
+    "Say you buy because price keeps bouncing off support. If price then closes firmly below it, the thesis is gone. You no longer have a trade with a reason, only a position with a loss."
+   ]
+  },
+  {
+   "h": "It is not the same as a stop loss",
+   "p": [
+    "The stop loss is the order that closes the position. Invalidation is the reasoning that tells you where that order belongs. They often share a price, but one is a tool and the other is a decision.",
+    "Many new traders place stops by money: risk 50, so the stop goes wherever 50 runs out. The market does not know your balance; it moves around highs, lows and levels. Over the last 27 sessions EUR/USD covered at least 31 pips from high to low every day, 68 on average. A 20 pip stop picked for budget reasons sits well inside that noise."
+   ]
+  },
+  {
+   "h": "Find the level first, then size the trade",
+   "p": [
+    "Reverse the order. Mark where the idea is wrong, put the stop just beyond it, then size the position so the loss equals your fixed risk if that level breaks. Structure decides where. Your risk rule decides how much.",
+    "A distant level means a smaller position, a close one a larger one, and the loss stays the same. The arithmetic is in [how to size a trade](/blog/how-to-size-a-trade-with-the-fusion-calculators/), and why that loss must stay small is in [drawdown maths](/blog/drawdown-maths-why-losses-cost-more-than-they-look/)."
+   ]
+  },
+  {
+   "h": "Invalidation is not always a price",
+   "p": [
+    "By price: a key level breaks. By condition: you expected a data release to land a certain way or a breakout to hold, and it did not. By time: a momentum trade that drifts sideways for hours has probably expired, even with the level intact.",
+    "Condition and time exits rarely fit a stop order, so they need a written rule and the discipline to act on it by hand."
+   ]
+  },
+  {
+   "h": "Write it down before you enter",
+   "p": [
+    "Define invalidation while you are calm. Once money is moving, the temptation is to widen the stop or find a new reason to stay. That is how a planned small loss becomes an unplanned large one.",
+    "Before each trade, answer one question: what has to happen for me to know I am wrong? If you cannot answer it, you have a hope, not a trade. Put the answer in your [trading plan](/blog/a-trading-plan-that-survives-volatility/) and check that your [order type](/blog/every-order-type-and-where-each-one-fails/) can execute it.",
+    "Good traders are wrong often. They lose small because they decided in advance what wrong looks like."
+   ]
+  },
+  {
+   "h": "What this means if you copy a strategy",
+   "p": [
+    "When you copy, the provider sets the exits, so trade level invalidation is theirs. Check that their history shows it: losses in a consistent range, stops in place, no positions left to run deep against them.",
+    "Your own invalidation sits one level up. Decide in advance what result, such as a maximum drawdown in percent, would tell you the strategy no longer fits you, and write it down before you start. Past results do not guarantee future ones, so the exit rule has to exist before you need it."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: Knowing When a Trade Is Wrong: A Guide to Invalidation (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/knowing-when-a-trade-is-wrong"
+  },
+  {
+   "title": "Wendling FX market data: EUR/USD daily high and low, 27 sessions from 26 October to 2 December 2026",
+   "url": "https://wendlingfx.com/data/market.json"
+  }
+ ],
+ "image_url": "blog/how-to-know-when-a-trade-is-wrong/photo.jpg",
+ "chart_url": "blog/how-to-know-when-a-trade-is-wrong/chart.png"
+}

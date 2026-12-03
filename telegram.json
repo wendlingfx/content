@@ -155,5 +155,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-day-2026-12-02.png",
     "caption": "Daily close, Dec 2: +9.3% on the account. 2 trades closed.\n\nVerified record: wendlingfx.com"
+  },
+  {
+    "id": "blog-how-to-know-when-a-trade-is-wrong",
+    "due": "2026-12-03T15:00:00Z",
+    "type": "text",
+    "caption": "Invalidation: how to know when a trade is wrong\n\nEvery trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size.\n\nRead: https://wendlingfx.com/blog/how-to-know-when-a-trade-is-wrong/"
   }
 ]
