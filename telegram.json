@@ -161,5 +161,12 @@
     "due": "2026-12-03T15:00:00Z",
     "type": "text",
     "caption": "Invalidation: how to know when a trade is wrong\n\nEvery trade needs a point where the idea is proven wrong. Find it before you enter, then let it set the stop and the size.\n\nRead: https://wendlingfx.com/blog/how-to-know-when-a-trade-is-wrong/"
+  },
+  {
+    "id": "card-mindset-2026-12-03",
+    "due": "2026-12-04T00:33:53Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-mindset-2026-12-03.png",
+    "caption": "Good traders are selective, not busy.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
   }
 ]
