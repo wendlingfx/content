@@ -168,5 +168,12 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-03.png",
     "caption": "Good traders are selective, not busy.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "card-day-2026-12-04",
+    "due": "2026-12-05T00:33:55Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-day-2026-12-04.png",
+    "caption": "Daily close, Dec 4: +1% on the account. 4 trades closed.\n\nVerified record: wendlingfx.com"
   }
 ]
