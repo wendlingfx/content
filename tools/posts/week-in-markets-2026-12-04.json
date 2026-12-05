@@ -1,0 +1,142 @@
+{
+ "slug": "week-in-markets-2026-12-04",
+ "title": "Week in markets: crypto scare, jobs miss, gold gains",
+ "date": "2026-12-04",
+ "dek": "An encryption warning sank bitcoin, an OpenAI report hit chip stocks, and a weak jobs report still left a Fed hike priced in.",
+ "sections": [
+  {
+   "h": "The short version",
+   "p": [
+    "Bitcoin had a brutal week and fell 19.2%. Gold went the other way and gained 3.8%. Stocks ended close to where they started: the Nasdaq 100 added 0.7%, the Dow slipped 0.1% and the DAX rose 1.4%. WTI crude lost 0.6%. The dollar stayed firm: EUR/USD fell 1.0%, GBP/USD 0.8%, and USD/JPY rose 0.7%.",
+    "Most of the damage came on Thursday and Friday. For how we got here, see [last week's notes](/blog/week-in-markets-2026-11-27/), when a Nvidia rebound lifted stocks and hot inflation data kept a December hike on the table."
+   ]
+  },
+  {
+   "h": "A cryptography warning hit bitcoin",
+   "p": [
+    "On Wednesday the NSA told owners of US national security systems to speed up their move to post-quantum cryptography, citing findings that frontier AI companies had reported to the government. A joint statement from the NSA, the White House cyber office and CISA said the advances do not pose an immediate and widespread threat, but none of the agencies said which systems were affected. That gap did the damage.",
+    "On our data bitcoin lost 9.2% on Thursday and another 10.6% on Friday. The Block, citing CoinGlass, counted more than $2 billion of crypto positions liquidated in 24 hours, almost all of them longs, and CoinDesk said bitcoin hit its lowest level since August 2024. Moves like this are where stops fill far from where they were placed, which is worth reading about in [every order type and where each one fails](/blog/every-order-type-and-where-each-one-fails/)."
+   ]
+  },
+  {
+   "h": "Stocks gave back the week on Friday",
+   "p": [
+    "The Nasdaq 100 was 3.4% above the prior Friday's close by Thursday evening. Then the Wall Street Journal reported that OpenAI ended November with annualized revenue of about $50 billion, roughly flat on two months earlier and nearly 20% short of its internal target. Chip makers that sell into the AI buildout took the hit, Nvidia fell 7.8% on the day according to Yahoo Finance, and the Nasdaq 100 dropped 2.6% on Friday. The DAX barely moved on Friday and kept its gain for the week."
+   ]
+  },
+  {
+   "h": "A jobs miss that did not change the Fed",
+   "p": [
+    "The BLS said payrolls fell by 6,000 in November, against forecasts for a gain of roughly 85,000 to 90,000. September and October were revised down by a combined 78,000. The unemployment rate dipped to 4.0%, and average hourly earnings rose 0.2% on the month and 3.0% on the year. Treasury yields fell after the release, but market reports said futures still priced a quarter point hike at next week's Fed meeting.",
+    "Earlier in the week the ISM manufacturing index for November came in at 55.4, with its prices gauge easing to 70.2 from 75.2. The dollar held near its highest level in about 20 months, and USD/JPY closed above 160 from Tuesday on, a level where Japan intervened earlier this year. The Bank of Japan meets on December 17 and 18."
+   ]
+  },
+  {
+   "h": "Gold climbed, oil went in a circle",
+   "p": [
+    "Gold rallied 2.0% on Thursday as money moved out of crypto and an ADP report showed slower private hiring. Friday was wide: on our data gold covered 4.4% from high to low and closed near the top of the day. A range like that changes how much size a stop can carry, which is the point of [a trading plan that survives volatility](/blog/a-trading-plan-that-survives-volatility/).",
+    "Oil opened the week after a Sunday video meeting of seven OPEC+ members, who did not announce any change to output targets and warned about disruptions to global energy flows. WTI was up 4.6% on the week by Wednesday, then fell 3.5% on Thursday as rising US crude stocks and expectations of a supply surplus outweighed Middle East risk."
+   ]
+  },
+  {
+   "h": "What to watch next week",
+   "p": [
+    "Tuesday, December 8: BLS revised productivity and costs for the third quarter.",
+    "Tuesday and Wednesday, December 8 to 9: FOMC meeting, with a new Summary of Economic Projections.",
+    "Wednesday, December 9: EIA weekly petroleum status report.",
+    "Thursday, December 10: BLS consumer price index and real earnings for November."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "BLS: The Employment Situation, November 2026",
+   "url": "https://www.bls.gov/news.release/empsit.htm"
+  },
+  {
+   "title": "BLS: schedule of selected releases, December 2026",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "title": "Federal Reserve: FOMC meeting calendar",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "EIA: Weekly Petroleum Status Report release schedule",
+   "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+  },
+  {
+   "title": "Euronews: bitcoin plunges to two year low after NSA warning on cryptography",
+   "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+  },
+  {
+   "title": "The Block: bitcoin plunges as liquidations top $2 billion",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+  },
+  {
+   "title": "CoinDesk: bitcoin slid on a cryptography warning that never said which systems were at risk",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+  },
+  {
+   "title": "Al Jazeera (Reuters): bitcoin plunges on encryption warnings",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+  },
+  {
+   "title": "Yahoo Finance: stock market today, December 4, 2026 (live coverage)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  },
+  {
+   "title": "Eurasia Business News: stock market today, December 4, 2026",
+   "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+  },
+  {
+   "title": "Eurasia Business News: stock market today, December 3, 2026",
+   "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-3-2026-bitcoin-slides-12-on-fears-ai-could-crack-crypto-security-nasdaq-gains-0-3-gold-jumps-to-3733/"
+  },
+  {
+   "title": "USAGOLD: daily precious metals market report, December 4, 2026",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-4-2026/"
+  },
+  {
+   "title": "investingLive: US ISM manufacturing PMI for November",
+   "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+  },
+  {
+   "title": "TMGM (FXStreet): Japanese yen draws closer to the 160.00 level",
+   "url": "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-draws-closer-to-the-key-16000-level-and-boosts-intervention-risks-202612011306"
+  },
+  {
+   "title": "AP via News4JAX: major OPEC+ members end meeting without disclosing 2027 production targets",
+   "url": "https://www.news4jax.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/"
+  },
+  {
+   "title": "Wendling FX market data (weekly changes)",
+   "url": "https://wendlingfx.com/data/market.json"
+  }
+ ],
+ "image": "site/blog/week-in-markets-2026-12-04/week.png",
+ "image_alt": "Bar chart: weekly change for nine markets, November 30 to December 4, 2026",
+ "figures": [
+  {
+   "image": "site/blog/week-in-markets-2026-12-04/daily.png",
+   "after": 1,
+   "alt": "Line chart: daily closes for bitcoin, gold, the Nasdaq 100 and WTI oil against the November 27 close",
+   "image_url": "blog/week-in-markets-2026-12-04/daily.png"
+  },
+  {
+   "image": "site/blog/week-in-markets-2026-12-04/range.png",
+   "after": 4,
+   "alt": "Bar chart: high to low range on December 4 for nine markets",
+   "image_url": "blog/week-in-markets-2026-12-04/range.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/week-in-markets-2026-12-04/photo.jpg",
+  "alt": "Rows of cooling fans on server racks in a data center lit in blue and pink",
+  "credit": "Winston Chen",
+  "credit_url": "https://unsplash.com/photos/close-up-of-server-cooling-fans-in-a-vibrant-data-center-iZe21DzHnUg",
+  "image_url": "blog/week-in-markets-2026-12-04/photo.jpg"
+ },
+ "image_url": "blog/week-in-markets-2026-12-04/photo.jpg",
+ "chart_url": "blog/week-in-markets-2026-12-04/week.png"
+}
