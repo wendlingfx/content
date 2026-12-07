@@ -191,5 +191,12 @@
     "file": "wendlingfx-2026-12-04-market.mp4",
     "due": "2026-12-05T13:00:00Z",
     "text": "The week in markets, Mon 30 to Fri 4: Bitcoin -19%, Gold +3.8%, Nasdaq +0.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
+  },
+  {
+    "id": "levels-2026-12-07",
+    "file": "wendlingfx-2026-12-07-levels.mp4",
+    "noTelegram": true,
+    "due": "2026-12-07T11:00:00Z",
+    "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
   }
 ]
