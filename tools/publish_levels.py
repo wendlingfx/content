@@ -16,7 +16,7 @@ def main():
     for i, r in enumerate(res):
         cid = f"levels-{r['sym'].lower()}-{d}"
         if cid not in {x.get('id') for x in tg}:
-            tg.append({'id': cid, 'due': f'{d}T11:0{i}:00Z', 'type': 'photo', 'file': 'media/levels/' + r['file'], 'caption': r['caption'] + '\n\nLevels on the chart, not trade signals.'})
+            tg.append({'id': cid, 'due': f'{d}T11:0{i}:00Z', 'type': 'photo', 'file': 'media/levels/' + r['file'], 'caption': r['caption']})
     music = os.path.join(ROOT, 'tools', 'music', random.Random(d).choice(sorted(f for f in os.listdir(os.path.join(ROOT, 'tools', 'music')) if f.endswith('.m4a'))))
     vid = f'wendlingfx-{d}-levels.mp4'; out = os.path.join(ROOT, 'media', vid); args = ['ffmpeg', '-y', '-loglevel', 'error']
     for r in res: args += ['-loop', '1', '-framerate', '30', '-t', '4', '-i', os.path.join(outd, r['file'])]
@@ -30,7 +30,7 @@ def main():
     vidid = f'levels-{d}'
     if vidid not in {x.get('id') for x in q}:
         q.append({'id': vidid, 'file': vid, 'noTelegram': True, 'due': f'{d}T11:00:00Z',
-                  'text': 'Levels on the chart this week: ' + ', '.join(r['sym'] for r in res) + '. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading'})
+                  'text': ' '.join(r['caption'].split('\n\n')[0] for r in res) + ' Levels on the chart, not signals. #forex #gold #bitcoin #trading'})
     json.dump(tg, open(tgp, 'w'), indent=2, ensure_ascii=False); json.dump(q, open(qp, 'w'), indent=2, ensure_ascii=False)
     print(json.dumps({'charts': [r['file'] for r in res], 'video': vid}))
 if __name__ == '__main__':

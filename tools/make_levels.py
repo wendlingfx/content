@@ -13,6 +13,38 @@ NAMES = {'BTCUSD': 'Bitcoin', 'XAUUSD': 'Gold', 'EURUSD': 'EUR/USD', 'USDCAD': '
 def get(n):
     with urllib.request.urlopen(f'https://wendlingfx.com/data/{n}?t={random.random()}', timeout=30) as r: return json.loads(r.read().decode())
 def fmt(sym, p): return f'{p:,.0f}' if sym in ('XAUUSD', 'BTCUSD') else (f'{p:.3f}' if sym.endswith('JPY') else f'{p:.4f}')
+# Weekly mood: the caption reads how hard the market moved last week and picks the tone (calm, strong, extreme).
+# Thresholds per asset (weekly % change): below the first = calm, below the second = strong, above = extreme.
+TIERS = {'XAUUSD': (1.5, 3.0), 'BTCUSD': (4.0, 10.0), 'EURUSD': (0.6, 1.5)}
+CLOSER = 'Levels on the chart. A map, not a signal.'
+def mood_caption(sym, pw, today):
+    name = NAMES.get(sym, sym); o, c = pw[0]['o'], pw[-1]['c']
+    hi, lo = max(b['h'] for b in pw), min(b['l'] for b in pw)
+    chg = (c - o) / o * 100; rng = hi - lo; pos = (c - lo) / rng if rng else 0.5
+    a, b = TIERS.get(sym, (1.0, 3.0)); mag = abs(chg); up = chg >= 0
+    pct = f'{mag:.1f}%'.replace('.0%', '%'); H, Lw = fmt(sym, hi), fmt(sym, lo)
+    rnd = random.Random(f'{sym}{today.isoformat()}')
+    if mag >= b and not up and pos <= 0.2:
+        body = rnd.choice([
+            (f'{name} lost {pct} in one week. From {H} to {Lw}.', 'This is what capitulation looks like: forced selling, liquidations, everyone asking if it is over.', 'Panic sellers or patient buyers: who wins this week? 👇'),
+            (f'{name} -{pct} in five days. {H} to {Lw}, almost without a pause.', 'Fear is in control. Weak hands are out, and the market is looking for whoever is still standing.', 'Is this the bottom, or just the first floor? 👇')])
+    elif mag >= b and up and pos >= 0.8:
+        body = rnd.choice([
+            (f'{name} ran {pct} in one week and closed near the top, at {fmt(sym, c)}.', 'Greed is back. This is when people chase, and when the market likes to test them.', 'Still room to run, or late to the party? 👇'),
+            (f'{name} +{pct}. Last week ended almost at the high, {H}.', 'Nobody wanted to be left out. FOMO is loud right now.', 'Breakout or trap? 👇')])
+    elif mag >= b:
+        body = rnd.choice([
+            (f'{name} moved {pct} last week, inside a {fmt(sym, lo)} to {H} range.', 'Big swings both ways. Stops got hit on both sides.', 'Which side breaks first this week? 👇'),
+            (f'Wild week for {name}: {"+" if up else "-"}{pct}, from {Lw} to {H}.', 'When the market moves like this, emotions trade more than plans.', 'Did you stick to your plan? 👇')])
+    elif mag >= a:
+        body = rnd.choice([
+            (f'{name} {"added" if up else "dropped"} {pct} last week.', f'{"Buyers" if up else "Sellers"} were in charge. Last week high {H}, low {Lw}.', f'{"Next stop above " + H if up else "Below " + Lw + " next"}, or was that the move? 👇'),
+            (f'{name}: {"+" if up else "-"}{pct} on the week, range {Lw} to {H}.', 'A clear move, not a quiet one. The question is follow-through.', 'Continuation or pullback this week? 👇')])
+    else:
+        body = rnd.choice([
+            (f'{name} barely moved last week: {"+" if up else "-"}{pct}, stuck between {Lw} and {H}.', 'Quiet weeks are when the market loads the next move.', 'Which side do you think breaks first? 👇'),
+            (f'Calm week for {name}. Range {Lw} to {H}.', 'No drama, no rush. Tight ranges rarely stay tight for long.', 'Up or down out of this box? 👇')])
+    return '\n\n'.join(body + (CLOSER,))
 def chart(sym, daily, h1, out):
     c4 = {}
     for t, o, h, l, c in h1:
@@ -57,7 +89,7 @@ def chart(sym, daily, h1, out):
     mc.tc(d, 1765, 'wendlingfx.com', inter(32, 'Medium'), MUTED)
     mc.tc(d, 1815, 'Levels on the chart, not trade signals.', inter(28, 'Regular'), DIM)
     name = f'wendlingfx-levels-{sym.lower()}-{today.isoformat()}.png'; img.save(os.path.join(out, name), optimize=True)
-    cap = f"{NAMES.get(sym, sym)} this week: last week's range {fmt(sym, L[1][0])} to {fmt(sym, L[0][0])}, week open {fmt(sym, wo[0]['o']) if wo else 'n/a'}."
+    cap = mood_caption(sym, pw, today)
     return name, cap
 def main():
     out = sys.argv[1]; syms = sys.argv[2:] or ['XAUUSD', 'EURUSD', 'BTCUSD']; os.makedirs(out, exist_ok=True)
