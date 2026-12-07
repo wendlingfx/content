@@ -344,11 +344,18 @@ def render(scenes, out_mp4, music):
     silent = os.path.join(tmpdir, 'silent.mp4')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', silent], check=True)
     total = sum(d for _, d in scenes)
+    if music is None:
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-c:v', 'copy', '-an', '-movflags', '+faststart', out_mp4], check=True)
+        for x in os.listdir(tmpdir): os.remove(os.path.join(tmpdir, x))
+        os.rmdir(tmpdir); return
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', music, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                     '-af', f'afade=t=out:st={total - 1.7:.2f}:d=1.7', '-c:a', 'aac', '-b:a', '160k', '-t', f'{total:.2f}',
                     '-movflags', '+faststart', out_mp4], check=True)
     for x in os.listdir(tmpdir): os.remove(os.path.join(tmpdir, x))
     os.rmdir(tmpdir)
+
+# Week and month result videos go out with no music: Lucas picks the sound in the TikTok app (07/12/2026).
+SILENT = ('week', 'month')
 
 def paused():
     try: return bool(json.load(open(os.path.join(os.path.dirname(HERE), 'server', 'pause.json'))).get('paused'))
@@ -369,7 +376,9 @@ def main():
     music = opt.get('--music') or random.Random(day.toordinal()).choice(tracks)
     os.makedirs(out, exist_ok=True)
     name = f'wendlingfx-{day.isoformat()}-{kind}.mp4'
-    render(scenes, os.path.join(out, name), os.path.join(mdir, music))
+    if kind in SILENT:  # Lucas adds the sound himself in the TikTok app (Buffer sends these as a phone notification)
+        music = None
+    render(scenes, os.path.join(out, name), os.path.join(mdir, music) if music else None)
     print(json.dumps({'file': name, 'kind': kind, 'text': text, 'music': music}))
 
 if __name__ == '__main__':

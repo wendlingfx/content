@@ -125,8 +125,10 @@ foreach ($items as $it) {
             $state[$old] = ['status' => 'replaced', 'by' => $item['id'], 'at' => gmdate('Y-m-d\TH:i\Z')]; $stateChanged = true;
         }
     }
+    // Week and month result videos have no music: Buffer sends them as a phone notification so Lucas adds the sound in TikTok (07/12/2026).
+    $isNotify = !empty($item['notify']) || preg_match('/-(week|month)\.mp4$/', $file);
     $q = 'mutation { createPost(input: { text: ' . s((string) $item['text']) . ', channelId: ' . s($channelId)
-       . ', schedulingType: automatic, ' . $sched
+       . ', schedulingType: ' . ($isNotify ? 'notification' : 'automatic') . ', ' . $sched
        . ', assets: [' . ($imgs
             ? implode(', ', array_map(fn($p) => '{ image: { url: ' . s($repoRaw . $p) . ' } }', $imgs))
             : '{ video: { url: ' . s($mediaBase . rawurlencode($file)) . ', metadata: { thumbnailOffset: 1000 } } }') . '] })'
