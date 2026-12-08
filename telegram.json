@@ -208,5 +208,12 @@
     "type": "photo",
     "file": "media/levels/wendlingfx-levels-btcusd-2026-12-07.png",
     "caption": "Bitcoin this week: last week's range 47,413 to 61,422, week open n/a.\n\nLevels on the chart, not trade signals."
+  },
+  {
+    "id": "card-day-2026-12-07",
+    "due": "2026-12-08T00:33:43Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-day-2026-12-07.png",
+    "caption": "Daily close, Dec 7: -17% on the account. 4 trades closed.\n\nVerified record: wendlingfx.com"
   }
 ]
