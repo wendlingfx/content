@@ -77,5 +77,6 @@
   "site/blog/yen-intervention-explained/photo.jpg": "blog/yen-intervention-explained/photo.jpg",
   "site/blog/yen-intervention-explained/fig3.png": "blog/yen-intervention-explained/fig3.png",
   "site/blog/yen-intervention-explained/fig2.png": "blog/yen-intervention-explained/fig2.png",
-  "site/blog/yen-intervention-explained/index.html": "blog/yen-intervention-explained/index.html"
+  "site/blog/yen-intervention-explained/index.html": "blog/yen-intervention-explained/index.html",
+  "server/ctrader-auth.php": "ctrader-auth.php"
 }
