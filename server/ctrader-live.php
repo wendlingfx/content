@@ -159,7 +159,7 @@ const RUN_MIN = 30; const RUN_PCT = 1.0;
 $pauseCfg = is_file(__DIR__ . '/pause.json') ? (json_decode((string) file_get_contents(__DIR__ . '/pause.json'), true) ?: []) : [];
 $tgCfgFile = __DIR__ . '/telegram.php';
 $runFile = __DIR__ . '/running-posts.json';
-if (empty($pauseCfg['paused']) && is_file($tgCfgFile) && $balance > 0) {
+if (empty($pauseCfg['paused']) && empty($pauseCfg['noOpenPosts']) && is_file($tgCfgFile) && $balance > 0) {
     $tgc = require $tgCfgFile; $tgTok = trim((string) ($tgc['token'] ?? '')); $tgChat = (string) ($tgc['chat'] ?? '@wendlingfx');
     $run = is_file($runFile) ? (json_decode((string) file_get_contents($runFile), true) ?: []) : [];
     $symFile = __DIR__ . '/ctrader-symbols.json';
@@ -222,7 +222,7 @@ foreach (($rc['position'] ?? []) as $pos) $nowIds[(string) $pos['positionId']] =
 if ($seenOpen === null || ($seenOpen['login'] ?? '') !== $want) {
     $seenOpen = ['login' => $want, 'ids' => array_fill_keys(array_keys($nowIds), time())]; // first run on this account: no posts
 } else {
-    if (empty($pauseCfg['paused']) && is_file($tgCfgFile)) {
+    if (empty($pauseCfg['paused']) && empty($pauseCfg['noOpenPosts']) && is_file($tgCfgFile)) {
         $tgc2 = $tgc ?? (require $tgCfgFile); $tk2 = trim((string) ($tgc2['token'] ?? '')); $ch2 = (string) ($tgc2['chat'] ?? '@wendlingfx');
         foreach ($nowIds as $pid => $ot) {
             if (isset($seenOpen['ids'][$pid])) continue;

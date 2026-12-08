@@ -1,6 +1,7 @@
 {
-  "note": "Content pause switch. When paused is true the server posts nothing to Telegram or TikTok except queue/telegram items whose id starts with one of the allow prefixes; running-trade posts and the weekly start reminder are off too. Health alerts keep working.",
+  "note": "Content pause switch. When paused is true the server posts nothing to Telegram or TikTok except queue/telegram items whose id starts with one of the allow prefixes; running-trade posts and the weekly start reminder are off too. Health alerts keep working. noOpenPosts true: no Telegram post while a position is open (new-position and running posts off, 08/12/2026: could read as a signal).",
   "paused": false,
+  "noOpenPosts": true,
   "allow": [
     "comingsoon",
     "blog-",
