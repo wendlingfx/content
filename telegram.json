@@ -215,5 +215,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-day-2026-12-07.png",
     "caption": "Daily close, Dec 7: -17% on the account. 4 trades closed.\n\nVerified record: wendlingfx.com"
+  },
+  {
+    "id": "blog-yen-intervention-explained",
+    "due": "2026-12-08T15:00:00Z",
+    "type": "text",
+    "caption": "Yen intervention explained: what changed when the US joined Japan\n\nJapan has stepped into the yen market about 23 times since 1991. In July 2026 the US joined in. Here is why that matters more than the size of the move.\n\nRead: https://wendlingfx.com/blog/yen-intervention-explained/"
   }
 ]

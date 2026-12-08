@@ -1,0 +1,100 @@
+{
+ "slug": "yen-intervention-explained",
+ "title": "Yen intervention explained: what changed when the US joined Japan",
+ "date": "2026-12-08",
+ "dek": "Japan has stepped into the yen market about 23 times since 1991. In July 2026 the US joined in. Here is why that matters more than the size of the move.",
+ "image": "site/blog/yen-intervention-explained/chart.png",
+ "image_alt": "Timeline of Japan's joint currency interventions: 1994-95 with the US and Europe, 1998 with the US, 2000 to support the euro, 2011 with the G7, and July 2026 with the US",
+ "photo": {
+  "image": "site/blog/yen-intervention-explained/photo.jpg",
+  "alt": "Tokyo Station's red brick building in front of the glass towers of the Marunouchi business district on a clear winter day",
+  "credit": "Dominic Kurniawan Suryaputra",
+  "credit_url": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-xb8MWJ8daAA",
+  "image_url": "blog/yen-intervention-explained/photo.jpg"
+ },
+ "sections": [
+  {
+   "h": "How USD/JPY got here",
+   "p": [
+    "For most of 2021 to 2026, USD/JPY climbed in a slow, steady line. The reason was not mysterious: US interest rates sat well above Japanese rates, and that gap made the yen the world's favourite funding currency.",
+    "The trade behind it is the carry trade. You borrow or sell the low yielding currency (the yen) and hold the higher yielding one (the dollar). As long as the pair drifts up, you collect interest and a price gain at the same time. According to Fusion Markets, by 29 July 2026 the pair had reached its highest level since 1986. Within about two and a half trading days it had fallen more than 5%, one of the sharpest reversals the pair has seen in years. The cause was a joint intervention by Japan and the United States."
+   ]
+  },
+  {
+   "h": "What FX intervention actually is",
+   "p": [
+    "Intervention is any attempt by an authority to push its own currency's value, directly or indirectly. It is more common than most retail traders think. Sometimes the goal is to cap a currency that is too strong and hurting exporters. Sometimes it is the opposite: to support a currency that has fallen so far that imports, energy above all, are getting expensive.",
+    "One thing holds across almost every episode. Intervention moves prices fast, but whether the move lasts depends on whether the economics underneath change."
+   ]
+  },
+  {
+   "h": "Japan's record: frequent, and mostly alone",
+   "p": [
+    "Official data cited by Fusion shows Japan has intervened roughly 23 times since 1991, both to weaken and to strengthen the yen. The Bank of Japan carries out the trades, but the decision belongs to the Ministry of Finance.",
+    "Almost all of those operations were unilateral. Only four involved partners before 2026: 1994-95 with the US and Europe, 1998 with the US, 2000 to support the euro, and 2011 with the G7 after the earthquake.",
+    "The solo attempts of 2022 and 2024 had something in common. They worked for a few days or a few weeks, then the uptrend resumed. Intervention can buy time. It cannot close a rate gap."
+   ]
+  },
+  {
+   "h": "What happened on 30 and 31 July 2026",
+   "p": [
+    "As Fusion describes it, the operation came in stages. On Thursday 30 July, Japan sold dollars and bought yen. Estimates based on Bank of Japan account data put the bill at around ¥8.45 trillion, about $53 billion.",
+    "Friday was different. The New York Fed reportedly sold euros to buy yen on behalf of the US Treasury. That made it the first bilateral US and Japan intervention since 1998, and a very different signal from the solo efforts markets had grown used to."
+   ]
+  },
+  {
+   "h": "Why both countries stepped in",
+   "p": [
+    "Japan's reason is mostly about imports. The country buys most of its energy abroad, so a weak yen combined with rising oil prices pushes up costs for companies and households.",
+    "The US had its own motive. Japan is one of the largest foreign holders of US Treasuries. Repeated solo interventions could force Tokyo to sell some of them, which would add pressure on US yields that were already high. A disorderly slide in the yen also carries risks for markets well beyond Japan."
+   ]
+  },
+  {
+   "h": "Why a joint move carries more weight",
+   "p": [
+    "Four things separate this episode from the earlier ones.",
+    "Size is harder to guess. When Japan acts alone, traders can estimate its reserves and its political patience, and lean against it. With the US involved, nobody knows how far the effort can go.",
+    "The funding changed. Fusion reports that Japan can now use the Fed's FIMA repo facility, pledging Treasuries as collateral to get dollars instead of selling them. That makes repeat operations more credible.",
+    "The message changed. Japan used to stay vague about whether it had acted, even though the price moves and later official data gave it away. This time officials confirmed quickly and warned they could do it again, and US officials joined in publicly.",
+    "Positioning was crowded. Speculators held large net short positions against the yen just before the operation. When that many traders are on the same side, forced exits do much of the work and amplify the move."
+   ]
+  },
+  {
+   "h": "What it did not change",
+   "p": [
+    "The rate gap is still there. The yen weakened because US rates stayed well above Japan's, and an intervention does not alter that. A lasting shift would need the gap to narrow or markets to start pricing Fed cuts, and Fusion notes the Bank of Japan's many hints at higher rates have lost credibility.",
+    "What did change is the shape of the risk. Holding a carry position used to pay twice, interest plus appreciation. Now the holder has to allow for sudden multi-figure drops that can come more than once. The chart below shows why that hurts: a single 5% move erases a year or more of interest income, and leverage magnifies both sides equally.",
+    "The practical point is about size, not direction. A position that was sensible when the worst day was a 1% dip is too big when a 5% gap is on the table. If the [drawdown maths](/blog/drawdown-maths-why-losses-cost-more-than-they-look/) is new to you, that is the place to start, and the [Fusion calculators](/blog/how-to-size-a-trade-with-the-fusion-calculators/) make it quick to check what a larger move would cost on a given lot size."
+   ]
+  },
+  {
+   "h": "If you copy a strategy",
+   "p": [
+    "When you copy someone else's trades, you inherit their exposure to events like this one, whether or not you follow the news. A strategy that trades yen pairs can take a gap that no stop loss fully protects against, and on a copy account it lands at the same moment.",
+    "Two questions are worth asking before you copy: how does the strategy size positions when volatility jumps, and what did its equity curve do in past shock weeks? Then set your own copy risk so that a bad week is survivable. A [trading plan that holds up in volatile markets](/blog/a-trading-plan-that-survives-volatility/) starts from the same idea: decide the loss you can live with first, and size everything else to fit it."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: USDJPY Joint Intervention Overview (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/USDJPY-intervention-analysis-overview"
+  }
+ ],
+ "figures": [
+  {
+   "image": "site/blog/yen-intervention-explained/fig3.png",
+   "after": 5,
+   "alt": "Table comparing Japan intervening alone with the joint US and Japan operation of July 2026: who acts, funding, communication and how markets read it, with the rate gap unchanged",
+   "image_url": "blog/yen-intervention-explained/fig3.png"
+  },
+  {
+   "image": "site/blog/yen-intervention-explained/fig2.png",
+   "after": 6,
+   "alt": "Bar chart: months of carry income erased by a 5% move, 30 months at a 2% rate gap, 20 at 3%, 15 at 4% and 12 at 5%",
+   "image_url": "blog/yen-intervention-explained/fig2.png"
+  }
+ ],
+ "image_url": "blog/yen-intervention-explained/photo.jpg",
+ "chart_url": "blog/yen-intervention-explained/chart.png"
+}
