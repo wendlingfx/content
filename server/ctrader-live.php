@@ -3,6 +3,7 @@
 // ../data/live.json = {updated, open, floatingPct, ok}. No symbols, prices or sizes are published.
 // Config: private/ctrader.php returns ['client_id','client_secret','access_token','refresh_token','account'].
 // Refreshed tokens are kept in private/ctrader-tokens.json. Run by cron every minute.
+register_shutdown_function(function () { if (is_file(__DIR__ . '/wa-bot.php')) include __DIR__ . '/wa-bot.php'; }); // WhatsApp group bot, once a minute
 
 $cfg     = require __DIR__ . '/ctrader.php';
 $tokFile = __DIR__ . '/ctrader-tokens.json';
