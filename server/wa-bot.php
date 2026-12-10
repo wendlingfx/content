@@ -25,7 +25,9 @@
     if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) return;
 
     $statusFile = dirname($dir) . '/data/wa-bot-status.json';
+    $prev = is_file($statusFile) ? (json_decode((string) file_get_contents($statusFile), true) ?: []) : [];
     $status = ['checked' => gmdate('Y-m-d\TH:i\Z')];
+    foreach (['lastError', 'lastErrorAt', 'lastAnswerAt', 'answeredTotal'] as $k) if (isset($prev[$k])) $status[$k] = $prev[$k];
 
     $http = function (string $u, array $headers, array $body, int $timeout = 30) {
         $ch = curl_init($u);
@@ -101,9 +103,17 @@
         $answer = '';
         foreach ((array) ($ai['content'] ?? []) as $b) if (($b['type'] ?? '') === 'text') $answer .= $b['text'];
         $answer = trim(preg_replace('/\s*[\x{2014}\x{2013}]\s*/u', ', ', $answer));
-        if ($c2 !== 200 || $answer === '') { $status['ok'] = false; $status['error'] = 'claude http ' . $c2; continue; }
+        $fail = function (string $why) use (&$st, &$status, $m, $stFile) {
+            $status['lastError'] = $why; $status['lastErrorAt'] = gmdate('Y-m-d\TH:i\Z');
+            $n = ($st['retry'][$m['id']] ?? 0) + 1; $st['retry'][$m['id']] = $n;
+            if ($n < 3) unset($st['seen'][$m['id']]); // try again next minute (max 3 times)
+            file_put_contents($stFile, json_encode($st));
+        };
+        if ($c2 !== 200 || $answer === '') { $fail('claude http ' . $c2 . ' ' . substr((string) ($ai['error']['type'] ?? ''), 0, 40)); continue; }
         [$c3] = $http($url . '/send/text', ['token: ' . $tok], ['number' => $group, 'text' => "🤖 WFX: " . $answer, 'replyid' => $m['id']]);
-        $status['answered'] = ($status['answered'] ?? 0) + 1; $status['lastSend'] = $c3;
+        if ($c3 !== 200) { $fail('uazapi send http ' . $c3); continue; }
+        $status['answered'] = ($status['answered'] ?? 0) + 1; $status['answeredTotal'] = ($status['answeredTotal'] ?? 0) + 1;
+        $status['lastAnswerAt'] = gmdate('Y-m-d\TH:i\Z');
     }
     @file_put_contents($statusFile, json_encode($status));
 })();
