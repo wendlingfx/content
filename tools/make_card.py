@@ -14,7 +14,7 @@ Same rules as the videos: English, % only, real numbers, no promises.
 """
 import json, os, sys, random, urllib.request, datetime as dt
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-from brand import header
+from brand import header, TYPES
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
@@ -66,9 +66,42 @@ def canvas():
     for y in range(0, H, 72): d.line([(0, y), (W, y)], fill=(18, 18, 18))
     return img, d
 
+TT_CX = 470  # TikTok: content centred left of the like/comment buttons
+
+def tiktok(bg, kind, layer, y0, y1, total, out, on_photo=False):
+    """TikTok copy of a card: everything inside the area the app leaves visible (below the top tabs,
+    above the caption, left of the buttons). The body drawn on `layer` (rows y0..y1) is scaled into it."""
+    img = bg.copy(); d = ImageDraw.Draw(img)
+    word, _, colr = TYPES[kind]
+    d.text((70, 232), word, font=unb(58, 800), fill=colr)
+    box = layer.crop((30, y0, W - 70, y1)); bw, bh = box.size
+    k = min(820 / bw, (1105 - 318) / bh)
+    box = box.resize((int(bw * k), int(bh * k)), Image.LANCZOS)
+    img.paste(box, (int(TT_CX - box.width / 2), 318), box)
+    def t(y, s, font, fill):
+        w = d.textlength(s, font=font); d.text((TT_CX - w / 2, y), s, font=font, fill=fill)
+    if total: t(1118, total, inter(36, 'SemiBold'), WHITE)
+    f = unb(58); w1 = d.textlength('w', font=f); w2 = d.textlength('fx', font=f); xx = TT_CX - (w1 + w2) / 2
+    d.text((xx, 1160), 'w', font=f, fill=WHITE); d.text((xx + w1, 1160), 'fx', font=f, fill=LIME)
+    t(1238, 'Verified on Myfxbook  ·  wendlingfx.com', inter(26, 'Medium'), (185, 185, 185) if on_photo else MUTED)
+    t(1276, 'Trading on margin is high risk. Not financial advice.', inter(21, 'Regular'), (150, 150, 150) if on_photo else DIM)
+    img.save(out, optimize=True)
+
+def tt_name(out): return out[:-4] + '-tt.png'
+
 def card(kind, title, big, sub, rows, bars, total, out):
+    bg, _ = canvas()
     img, d = canvas()
     header(d, kind, fmt='IMAGE')
+    layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    for d in (d, ImageDraw.Draw(layer)):
+        card_body(d, title, big, sub, rows, bars)
+    d = ImageDraw.Draw(img)
+    tiktok(bg, kind, layer, 330, 1560, total, tt_name(out))
+    card_foot(d, total)
+    img.save(out, optimize=True)
+
+def card_body(d, title, big, sub, rows, bars):
     tc(d, 340, title, fit(d, title, 60, 800), WHITE)
     s = pc(big); tc(d, 440, s, fit(d, s, 210, 820), col(big))
     tc(d, 690, sub, inter(42, 'Medium'), MUTED)
@@ -102,12 +135,13 @@ def card(kind, title, big, sub, rows, bars, total, out):
             if n <= 8:
                 vs = pc(v); fv = inter(24); wv = d.textlength(vs, font=fv)
                 d.text((xa + bw / 2 - wv / 2, (base_y - h - 32) if v >= 0 else (base_y + h + 4)), vs, font=fv, fill=col(v))
+
+def card_foot(d, total):
     tc(d, 1600, total, inter(40, 'SemiBold'), WHITE)
     f = unb(84); w1 = d.textlength('w', font=f); w2 = d.textlength('fx', font=f); xx = CX - (w1 + w2) / 2
     d.text((xx, 1650), 'w', font=f, fill=WHITE); d.text((xx + w1, 1650), 'fx', font=f, fill=LIME)
     tc(d, 1750, 'Verified on Myfxbook  ·  wendlingfx.com', inter(32, 'Medium'), MUTED)
     tc(d, 1810, 'Trading on margin is high risk. Not financial advice.', inter(26, 'Regular'), DIM)
-    img.save(out, optimize=True)
 
 def summary_rows(tr):
     wins = [p for p in tr if p > 0]; losses = [p for p in tr if p < 0]
@@ -218,18 +252,22 @@ def mindset(date, out_dir, stats, dry=False):
     q, used, up = pick_quote(s)
     bgp, bg_used, bg_up = pick_bg(date)
     img, d = photo_canvas(bgp) if bgp else canvas()
+    bg = img.copy()
     header(d, 'mindset', fmt='IMAGE', subline=False)
     title = date.strftime('%A, %b %-d')
-    tc(d, 340, title, fit(d, title, 60, 800), WHITE)
-    size = 96
-    while True:
-        f = unb(size, 700); lines = wrap(d, q['quote'], f, 860)
-        if len(lines) * size * 1.25 <= 700 or size <= 56: break
-        size -= 6
-    y = 470 + (700 - len(lines) * size * 1.25) / 2
-    for ln in lines:
-        tc(d, y, ln, f, WHITE); y += size * 1.25
-    tc(d, 1260, 'No trades today.', inter(46, 'Medium'), (200, 200, 200) if bgp else MUTED)
+    layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    for dd in (d, ImageDraw.Draw(layer)):
+        tc(dd, 340, title, fit(dd, title, 60, 800), WHITE)
+        size = 96
+        while True:
+            f = unb(size, 700); lines = wrap(dd, q['quote'], f, 860)
+            if len(lines) * size * 1.25 <= 700 or size <= 56: break
+            size -= 6
+        y = 470 + (700 - len(lines) * size * 1.25) / 2
+        for ln in lines:
+            tc(dd, y, ln, f, WHITE); y += size * 1.25
+        tc(dd, 1260, 'No trades today.', inter(46, 'Medium'), (200, 200, 200) if bgp else MUTED)
+    tiktok(bg, 'mindset', layer, 330, 1320, total_line(stats), os.path.join(out_dir, f'wendlingfx-mindset-{s}-tt.png'), on_photo=bool(bgp))
     tc(d, 1600, total_line(stats), inter(40, 'SemiBold'), WHITE)
     f = unb(84); w1 = d.textlength('w', font=f); w2 = d.textlength('fx', font=f); xx = CX - (w1 + w2) / 2
     d.text((xx, 1650), 'w', font=f, fill=WHITE); d.text((xx + w1, 1650), 'fx', font=f, fill=LIME)

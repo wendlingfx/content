@@ -49,7 +49,9 @@ def main():
             tg.append({'id': cid, 'due': tg_due, 'type': 'photo', 'file': path, 'caption': r['caption']})
         if cid not in have_q:
             vid = r['file'].replace('.png', '.mp4')
-            if not dry: card_video(os.path.join(CARDS, r['file']), os.path.join(ROOT, 'media', vid), r['period'])
+            src = os.path.join(CARDS, r['file'][:-4] + '-tt.png')  # TikTok layout: clear of the app's tabs, caption and buttons
+            if not os.path.exists(src): src = os.path.join(CARDS, r['file'])
+            if not dry: card_video(src, os.path.join(ROOT, 'media', vid), r['period'])
             first = r['caption'].split('\n')[0]
             text = (first + ' No trades today. ' if r['kind'] == 'mindset' else first + ' Verified on Myfxbook. ') + TAGS[r['kind']]
             q.append({'id': cid, 'file': vid, 'noTelegram': True, 'due': tt_due, 'text': text})
