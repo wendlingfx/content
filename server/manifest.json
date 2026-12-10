@@ -81,5 +81,10 @@
   "server/ctrader-auth.php": "ctrader-auth.php",
   "server/wa-bot.php": "private/wa-bot.php",
   "server/wa-bot-context.md": "private/wa-bot-context.md",
-  "server/wa-bot-setup.php": "wa-bot-setup.php"
+  "server/wa-bot-setup.php": "wa-bot-setup.php",
+  "site/blog/why-fx-moves-before-the-news/chart.png": "blog/why-fx-moves-before-the-news/chart.png",
+  "site/blog/why-fx-moves-before-the-news/photo.jpg": "blog/why-fx-moves-before-the-news/photo.jpg",
+  "site/blog/why-fx-moves-before-the-news/fig2.png": "blog/why-fx-moves-before-the-news/fig2.png",
+  "site/blog/why-fx-moves-before-the-news/fig3.png": "blog/why-fx-moves-before-the-news/fig3.png",
+  "site/blog/why-fx-moves-before-the-news/index.html": "blog/why-fx-moves-before-the-news/index.html"
 }

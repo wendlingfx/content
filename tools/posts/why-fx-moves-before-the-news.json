@@ -1,0 +1,89 @@
+{
+ "slug": "why-fx-moves-before-the-news",
+ "title": "Why FX moves before the news comes out",
+ "dek": "Price often runs ahead of a big release and then goes quiet when the number lands. That is positioning, not a leak.",
+ "date": "2026-12-10",
+ "image": "site/blog/why-fx-moves-before-the-news/chart.png",
+ "image_alt": "Four stages around a scheduled release: forecast, positioning, liquidity and the release itself",
+ "figures": [
+  {
+   "image": "site/blog/why-fx-moves-before-the-news/fig2.png",
+   "after": 2,
+   "alt": "Two by two grid: data in line or far from forecast, against a market already leaning or not positioned, with the likely reaction in each box",
+   "image_url": "blog/why-fx-moves-before-the-news/fig2.png"
+  },
+  {
+   "image": "site/blog/why-fx-moves-before-the-news/fig3.png",
+   "after": 4,
+   "alt": "Bar chart of Fusion Markets' example: the same CPI print moving price 20 pips when the trade is crowded and 120 pips when it is not",
+   "image_url": "blog/why-fx-moves-before-the-news/fig3.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/why-fx-moves-before-the-news/photo.jpg",
+  "alt": "A trader holding a phone calculator in front of monitors showing candlestick charts",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-computer-screens-with-calculator--DWqOL_d91I",
+  "image_url": "blog/why-fx-moves-before-the-news/photo.jpg"
+ },
+ "sections": [
+  {
+   "h": "",
+   "p": [
+    "Anyone who has watched a chart into a major release has seen it. The pair starts moving well before the data, then the number prints and nothing much happens, or the move reverses.",
+    "It looks like someone knew. Usually nobody did. Currencies trade on what people expect, and expectations get priced long before the headline."
+   ]
+  },
+  {
+   "h": "Expectations move markets, not headlines",
+   "p": [
+    "Every scheduled release comes with a forecast. Economists and banks publish estimates, and by release day there is a consensus with money already placed on it.",
+    "If US inflation is expected to run hot, traders buy the dollar early. A print that matches the forecast adds nothing new, so the reaction is small.",
+    "Fusion Markets shows this with AUD/USD around the RBA decision on 3 February 2026. The market had been buying the pair for weeks on hike expectations. The announcement brought a brief spike, and it faded quickly because the outcome was already in the price."
+   ]
+  },
+  {
+   "h": "Positioning starts the move early",
+   "p": [
+    "FX is a forward looking market. Macro funds, asset managers and corporate hedgers trade probabilities. They do not wait for confirmation.",
+    "The early lean is strongest when the recent data trend is clear, central bank guidance is plain, consensus is one sided and risk sentiment points the same way. Then the release only validates what the market holds. Once everyone is in, nobody is left to push price further: \"buy the rumour, sell the fact\"."
+   ]
+  },
+  {
+   "h": "Liquidity thins before the release",
+   "p": [
+    "Ahead of high impact data, liquidity providers adjust their quotes. Spreads widen, depth drops, and a large order moves price more than it would an hour earlier. A big player trimming exposure can shift the pair with no new information.",
+    "On a one minute chart that looks like the market knows something. It is risk management done in advance, the same thin book problem as [trading over the holidays](/blog/what-changes-when-you-trade-over-the-holidays/), compressed into minutes."
+   ]
+  },
+  {
+   "h": "When the number lands",
+   "p": [
+    "Three things decide the reaction: the actual figure, the forecast, and how the market is positioned. Data that beats expectations into a market already long may barely register. A surprise that is large relative to positioning is what makes volatility expand.",
+    "Fusion's example: the same CPI print can move a pair 20 pips one month and 120 the next, depending on how crowded the trade was. Its comparison is EUR/USD, which was not trending into a US CPI release, then dropped on a run of large candles when the number came in stronger than expected. Same kind of event as the RBA case, different positioning."
+   ]
+  },
+  {
+   "h": "What this means for traders",
+   "p": [
+    "Chasing the spike at release time means entering at the most expensive point of the sequence: widest spread, thinnest book, highest slippage. Market and stop orders are exactly where that cost shows up, as we explain in [every order type and where each one fails](/blog/every-order-type-and-where-each-one-fails/).",
+    "That is not a case for jumping in before every release. It is a case for reading the run up: trend into the event, momentum and volume, and where price sits against consensus. If the pair has already run hard and the data only confirms it, the bigger risk may be a fade. A release can also be the condition that proves a trade wrong, so it belongs in your [invalidation plan](/blog/how-to-know-when-a-trade-is-wrong/) before you enter."
+   ]
+  },
+  {
+   "h": "What this means if you copy a strategy",
+   "p": [
+    "When you copy someone, their positioning into a release becomes yours. Check whether the strategy holds trades through major data or steps aside. Copied orders fill at your broker, so release spreads and slippage land on your fills too.",
+    "Size your copy for the gap, not the average day. Losses taken in one fast move are harder to recover than they look, as [drawdown maths](/blog/drawdown-maths-why-losses-cost-more-than-they-look/) shows."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: Why FX Markets React Before the News Hits (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/why-fx-markets-react"
+  }
+ ],
+ "image_url": "blog/why-fx-moves-before-the-news/photo.jpg",
+ "chart_url": "blog/why-fx-moves-before-the-news/chart.png"
+}

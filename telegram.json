@@ -235,5 +235,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-09.png",
     "caption": "Not trading is also a trade.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "blog-why-fx-moves-before-the-news",
+    "due": "2026-12-10T15:00:00Z",
+    "type": "text",
+    "caption": "Why FX moves before the news comes out\n\nPrice often runs ahead of a big release and then goes quiet when the number lands. That is positioning, not a leak.\n\nRead: https://wendlingfx.com/blog/why-fx-moves-before-the-news/"
   }
 ]
