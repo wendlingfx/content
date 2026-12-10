@@ -68,7 +68,7 @@
     foreach ($msgs as $m) {
         if (isset($seen[$m['id']])) continue;
         $seen[$m['id']] = time();
-        if ($first) continue; // first run: only learn what is already there
+        if ($first && ($m['ts'] === 0 || time() - $m['ts'] > 900)) continue; // first run: old messages are only learned
         if (strpos($m['text'], '🤖 WFX:') === 0) continue; // our own answers
         if (stripos($m['text'], '@wfx') === false) continue;
         if ($m['ts'] > 0 && time() - $m['ts'] > 1800) continue; // old mention, skip
@@ -78,6 +78,10 @@
     $st['seen'] = $seen;
     file_put_contents($stFile, json_encode($st));
     $status['ok'] = true; $status['read'] = count($msgs);
+    $status['mentions'] = count(array_filter($msgs, fn($m) => stripos($m['text'], '@wfx') !== false));
+    $status['todo'] = count($todo); $status['raw'] = count($list);
+    $status['newest'] = $msgs ? gmdate('Y-m-d\TH:i\Z', end($msgs)['ts']) : null;
+    $status['fields'] = isset($list[0]) && is_array($list[0]) ? array_slice(array_keys($list[0]), 0, 40) : [];
     if (!$todo) { @file_put_contents($statusFile, json_encode($status)); return; }
 
     // 2. Context: fixed notes + public data
