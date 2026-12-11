@@ -241,5 +241,12 @@
     "due": "2026-12-10T15:00:00Z",
     "type": "text",
     "caption": "Why FX moves before the news comes out\n\nPrice often runs ahead of a big release and then goes quiet when the number lands. That is positioning, not a leak.\n\nRead: https://wendlingfx.com/blog/why-fx-moves-before-the-news/"
+  },
+  {
+    "id": "card-day-2026-12-10",
+    "due": "2026-12-11T00:33:32Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-day-2026-12-10.png",
+    "caption": "Daily close, Dec 10: +189% on the account. 2 trades closed.\n\nVerified record: wendlingfx.com"
   }
 ]
