@@ -66,26 +66,27 @@ def canvas():
     for y in range(0, H, 72): d.line([(0, y), (W, y)], fill=(18, 18, 18))
     return img, d
 
-TT_CX = 470  # TikTok: content centred left of the like/comment buttons
+TT_CX = 480  # TikTok: centre of the area left free by the app (buttons on the right)
 
 def tiktok(bg, kind, layer, y0, y1, total, out, on_photo=False):
-    """TikTok copy of a card: everything inside the area the app leaves visible (below the top tabs,
-    above the caption, left of the buttons). The body drawn on `layer` (rows y0..y1) is scaled into it."""
+    """TikTok copy of a card: everything inside the area the app leaves visible (below the search bar,
+    above the caption, left of the buttons), as big as fits. The body drawn on `layer` (rows y0..y1,
+    x 60..940, centred on CX) is scaled into y 285..1265."""
     img = bg.copy(); d = ImageDraw.Draw(img)
     word, _, colr = TYPES[kind]
-    d.text((70, 232), word, font=unb(58, 800), fill=colr)
-    box = layer.crop((30, y0, W - 70, y1)); bw, bh = box.size
-    k = min(820 / bw, (1105 - 318) / bh)
+    f = unb(72, 800); d.text((TT_CX - d.textlength(word, font=f) / 2, 175), word, font=f, fill=colr)
+    box = layer.crop((60, y0, 940, y1)); bw, bh = box.size
+    k = min(800 / bw, (1265 - 285) / bh)
     box = box.resize((int(bw * k), int(bh * k)), Image.LANCZOS)
-    img.paste(box, (int(TT_CX - box.width / 2), 318), box)
+    img.paste(box, (int(TT_CX - box.width / 2), 285 + int((1265 - 285 - box.height) / 2)), box)
     def t(y, s, font, fill):
         w = d.textlength(s, font=font); d.text((TT_CX - w / 2, y), s, font=font, fill=fill)
-    if total: t(1118, total, inter(36, 'SemiBold'), WHITE)
-    f = unb(58); w1 = d.textlength('w', font=f); w2 = d.textlength('fx', font=f); xx = TT_CX - (w1 + w2) / 2
-    d.text((xx, 1160), 'w', font=f, fill=WHITE); d.text((xx + w1, 1160), 'fx', font=f, fill=LIME)
-    t(1238, 'Verified on Myfxbook  ·  wendlingfx.com', inter(26, 'Medium'), (185, 185, 185) if on_photo else MUTED)
-    t(1276, 'Trading on margin is high risk. Not financial advice.', inter(21, 'Regular'), (150, 150, 150) if on_photo else DIM)
-    img.save(out, optimize=True)
+    if total: t(1285, total, inter(40, 'SemiBold'), WHITE)
+    f = unb(70); w1 = d.textlength('w', font=f); w2 = d.textlength('fx', font=f); xx = TT_CX - (w1 + w2) / 2
+    d.text((xx, 1335), 'w', font=f, fill=WHITE); d.text((xx + w1, 1335), 'fx', font=f, fill=LIME)
+    t(1425, 'Verified on Myfxbook  ·  wendlingfx.com', inter(30, 'Medium'), (185, 185, 185) if on_photo else MUTED)
+    t(1468, 'Trading on margin is high risk. Not financial advice.', inter(24, 'Regular'), (150, 150, 150) if on_photo else DIM)
+    img.save(out)
 
 def tt_name(out): return out[:-4] + '-tt.png'
 
