@@ -1,0 +1,149 @@
+{
+ "slug": "week-in-markets-2026-12-11",
+ "title": "Week in markets: Fed hikes, stocks slide, oil breaks $80",
+ "date": "2026-12-11",
+ "dek": "A unanimous Fed hike and a hawkish dot plot set up a broad Thursday selloff, and WTI crude fell 5.5% on Friday alone.",
+ "sections": [
+  {
+   "h": "The short version",
+   "p": [
+    "WTI crude was the big mover, down 7.6% on the week. Stocks fell on both sides of the Atlantic: the Dow lost 3.3%, the DAX 2.3% and the Nasdaq 100 2.0%. Gold slipped 1.7%. The dollar firmed against the euro and the pound, which fell 0.4% and 0.5%, and USD/JPY added 0.4%. Bitcoin ended up 0.5%, after a round trip of more than 5% each way midweek.",
+    "Almost all of the equity damage came on one day. On our data the Dow dropped 3.4% and the Nasdaq 100 3.6% on Thursday, while Monday to Wednesday were small moves. For the setup going into this week, see [last week's notes](/blog/week-in-markets-2026-12-04/), when a weak jobs report still left a hike priced in."
+   ]
+  },
+  {
+   "h": "The Fed hiked and gave no all clear",
+   "p": [
+    "On Wednesday the FOMC raised the federal funds target range by a quarter point to 4% to 4.25%, with all twelve voters in favor. The statement said inflation remains elevated and offered no guidance on the next move. In the press conference Chair Warsh said the median projection for the funds rate at the end of 2027 is 4.6%, which implies more tightening next year. Stocks dipped about 0.9% after the decision and recovered to close little changed."
+   ]
+  },
+  {
+   "h": "A soft CPI did not save Thursday",
+   "p": [
+    "The November CPI, released Thursday morning, was softer than October's: prices fell 0.1% on the month, pulled down by an 8.6% drop in gasoline. Core prices rose 0.2% on the month and 2.9% on the year, and headline inflation was still 3.7% on the year.",
+    "Stocks sold off anyway. The AP reported that nearly 95% of S&P 500 members fell. The S&P 500 lost 2.9%, chipmakers led the decline with the Philadelphia semiconductor index down 4.7%, and the VIX rose to about 26. Reports pointed to the Fed outlook and renewed worry about how AI infrastructure will be financed. The Nasdaq 100 bounced 1.6% on Friday on our data, and the Dow was flat."
+   ]
+  },
+  {
+   "h": "Oil broke below $80",
+   "p": [
+    "WTI fell 5.5% on Friday alone and covered 6.9% from high to low, the widest range of the nine markets we track. Reports tied the drop to easing Middle East risk: record export volumes out of the Persian Gulf according to US Central Command, a House vote on Thursday backing a resolution to halt the Iran war unless Congress authorizes it, and a change of prime minister in Israel, which analysts at SEB said lowers the risk of a unilateral strike on Iran.",
+    "The IEA's December report still sees a 2027 supply surplus, now 2.5 million barrels a day instead of 3.8 million. Days like Friday are where stop distances matter more than entries, which is the point of [a trading plan that survives volatility](/blog/a-trading-plan-that-survives-volatility/)."
+   ]
+  },
+  {
+   "h": "Gold, bitcoin and the yen",
+   "p": [
+    "Gold rose 2.0% on Wednesday, then lost 3.9% on Thursday as the dollar jumped and stocks fell, and recovered 1.3% on Friday. Bitcoin climbed 5.4% on Wednesday after the Labor Department moved to widen crypto access in 401(k) plans and the SEC proposed easier custody rules for broker dealers. It gave that back on Thursday.",
+    "USD/JPY closed the week at 161.4, above 160 every day. That is the area where Japan has stepped in before, explained in [yen intervention explained](/blog/yen-intervention-explained/)."
+   ]
+  },
+  {
+   "h": "What to watch next week",
+   "p": [
+    "Wednesday and Thursday, December 16 to 17: ECB Governing Council monetary policy meeting, with a press conference on Thursday.",
+    "Thursday, December 17: Bank of England Monetary Policy Summary and minutes.",
+    "Thursday and Friday, December 17 to 18: Bank of Japan Monetary Policy Meeting."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Federal Reserve: FOMC statement, December 9, 2026",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+  },
+  {
+   "title": "FOMCDiff: December 9, 2026 press conference transcript",
+   "url": "https://fomcdiff.com/presser/20261209"
+  },
+  {
+   "title": "Advisor Perspectives: Fed's interest rate decision, December 9, 2026",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=real-estate"
+  },
+  {
+   "title": "BLS: Consumer Price Index, November 2026",
+   "url": "https://www.bls.gov/news.release/cpi.htm"
+  },
+  {
+   "title": "AP via Yahoo Finance: how major US stock indexes fared, December 10, 2026",
+   "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"
+  },
+  {
+   "title": "CEO Economy: NYSE market close, December 10, 2026",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+  },
+  {
+   "title": "STL News: stock market today update, December 10, 2026",
+   "url": "https://www.stl.news/stock-market-today-update-december-10-2026-930-pm-et/"
+  },
+  {
+   "title": "Yahoo Finance: stock market today, December 9, 2026 (live coverage)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+  },
+  {
+   "title": "Kitco: gold plunges nearly 4%, silver drops 8%",
+   "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+  },
+  {
+   "title": "The Motley Fool: crypto market today, December 9, 2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/"
+  },
+  {
+   "title": "PYMNTS: bitcoin rebounds past $50,000",
+   "url": "https://www.pymnts.com/blockchain/bitcoin/2026/bitcoin-rebounds-past-50000-as-crypto-giants-team-up-against-quantum-threats/"
+  },
+  {
+   "title": "FXEmpire: oil price forecast, WTI breaks below $80",
+   "url": "https://www.fxempire.com/forecasts/article/oil-price-forecast-wti-breaks-below-80-as-brent-tests-85-support-1651573"
+  },
+  {
+   "title": "HDFC Sky: Brent crude oil price today, December 11, 2026",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-11-2026-brent-falls-2percent-to-88-4-as-iran-war-risk-premium-eases"
+  },
+  {
+   "title": "Around Prague: why is oil down today, December 11, 2026",
+   "url": "https://aroundprague.cz/en/news/us/why-is-oil-down-today-wti-crude-falls-6-90-to-76-26-as-middle-east-supply-hopes"
+  },
+  {
+   "title": "ECB: meetings of the Governing Council",
+   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  {
+   "title": "Bank of England: upcoming MPC dates",
+   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  {
+   "title": "Bank of Japan: monetary policy meeting schedule",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  {
+   "title": "Wendling FX market data (weekly changes)",
+   "url": "https://wendlingfx.com/data/market.json"
+  }
+ ],
+ "image": "site/blog/week-in-markets-2026-12-11/week.png",
+ "image_alt": "Bar chart: weekly change for nine markets, December 7 to 11, 2026",
+ "figures": [
+  {
+   "image": "site/blog/week-in-markets-2026-12-11/daily.png",
+   "after": 2,
+   "alt": "Line chart: daily closes for WTI oil, the Dow, the Nasdaq 100 and gold against the December 4 close",
+   "image_url": "blog/week-in-markets-2026-12-11/daily.png"
+  },
+  {
+   "image": "site/blog/week-in-markets-2026-12-11/range.png",
+   "after": 3,
+   "alt": "Bar chart: high to low range on December 11 for nine markets",
+   "image_url": "blog/week-in-markets-2026-12-11/range.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/week-in-markets-2026-12-11/photo.jpg",
+  "alt": "Aerial view of an oil tanker with a green deck cutting through blue water",
+  "credit": "Venti Views",
+  "credit_url": "https://unsplash.com/photos/tm_pBZ5UHiU",
+  "image_url": "blog/week-in-markets-2026-12-11/photo.jpg"
+ },
+ "image_url": "blog/week-in-markets-2026-12-11/photo.jpg",
+ "chart_url": "blog/week-in-markets-2026-12-11/week.png"
+}

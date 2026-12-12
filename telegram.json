@@ -255,5 +255,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-11.png",
     "caption": "Activity is not progress. Patience is part of the method.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "blog-2026-12-11",
+    "due": "2026-12-12T13:05:00Z",
+    "type": "text",
+    "caption": "Week in markets: Fed hikes, stocks slide, oil breaks $80\n\nA unanimous Fed hike and a hawkish dot plot set up a broad Thursday selloff, and WTI crude fell 5.5% on Friday alone.\n\nRead: https://wendlingfx.com/blog/week-in-markets-2026-12-11/"
   }
 ]
