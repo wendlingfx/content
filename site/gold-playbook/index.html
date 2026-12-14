@@ -1,92 +1,210 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Gold Playbook · free guide to trading gold · WFX</title>
-<meta name="description" content="A short, practical guide to trading XAUUSD now that gold moves ten times more than it did in 2017. Sizing, stops, sessions and news days. Free.">
-<meta property="og:title" content="The Gold Playbook · free guide to trading gold">
-<meta property="og:description" content="Gold's average day went from about $11 in 2017 to $120 in 2026. Trade it like it.">
+<title>The Gold Playbook · free guide · WFX</title>
+<meta name="description" content="Gold now moves ten times more than it did in 2017. The free Gold Playbook shows how to size, place stops and trade news days on XAUUSD without blowing the account.">
+<meta property="og:title" content="The Gold Playbook · free">
+<meta property="og:description" content="The lot size mistake that is blowing gold accounts in 2026, and the one-line fix.">
 <meta property="og:image" content="https://wendlingfx.com/gold-playbook/img/e0-ebook.jpg">
 <link rel="icon" href="/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"><style>:root{--ink:#14181F;--gold:#A8740C;--gold2:#D9A93F;--paper:#FFFDF8;--bg:#F4EFE5;--muted:#6B6F76;--rule:#E5DED0}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap">
+<style>
+:root{--bg:#0D0F12;--bg2:#15181D;--card:#1B1F26;--line:#2A2F38;--text:#EDEAE3;--mut:#9BA0A8;--gold:#E0B04A;--gold2:#B8862A;--green:#4FD18B;--paper:#FFFDF8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--gold)}
-.sans,h1,h2,h3,.kicker,.btn,nav{font-family:'Archivo Narrow','Arial Narrow',Arial,sans-serif}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;background:var(--ink)}
-nav a{color:#fff;text-decoration:none;font-weight:700;letter-spacing:3px;font-size:20px}
-nav span{color:var(--gold2);font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-.kicker{color:var(--gold);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:14px;margin-bottom:14px}
-h1{font-size:clamp(38px,5.4vw,64px);line-height:1.02;letter-spacing:-.5px;font-weight:700;margin-bottom:20px}
-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;font-weight:700;margin-bottom:16px}
-h3{font-size:20px;font-weight:700;margin-bottom:6px}
-.lead{font-size:21px;color:#2B2F36;max-width:560px}
-.btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:16px 26px;font-size:16px}
-.btn:hover{background:#8F620A}
-.rule{border:0;border-top:1px solid var(--rule);margin:0}
-section{padding:64px 0}
-.muted{color:var(--muted)}
-small,.cap{font-family:'Archivo Narrow',Arial,sans-serif;font-size:14px;color:var(--muted)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
-footer{background:var(--ink);color:#B9BDC4;padding:36px 0;font-family:'Archivo Narrow',Arial,sans-serif;font-size:14px;line-height:1.6}
-footer a{color:#fff}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start;padding:56px 0 64px}
-.formbox{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--gold);padding:8px 6px 6px}
-.formnote{font-family:'Archivo Narrow',Arial,sans-serif;font-size:14px;color:var(--muted);padding:10px 4px 0}
-.pts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--rule);margin:26px 0 0}
-.pts div{padding:16px 18px;border-right:1px solid var(--rule);background:#fff}.pts div:last-child{border-right:0}
-.pts b{display:block;font-family:'Archivo Narrow',Arial,sans-serif;font-size:32px;line-height:1.1}
-.pts span{font-family:'Archivo Narrow',Arial,sans-serif;font-size:14px;color:var(--muted)}
-.band{background:var(--bg)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.toc{list-style:none;counter-reset:c;border-top:1px solid var(--rule)}
-.toc li{counter-increment:c;display:grid;grid-template-columns:52px 1fr;padding:16px 0;border-bottom:1px solid var(--rule)}
-.toc li:before{content:counter(c,decimal-leading-zero);font-family:'Archivo Narrow',Arial,sans-serif;font-weight:700;color:var(--gold);font-size:20px}
-.toc b{font-family:'Archivo Narrow',Arial,sans-serif;font-size:20px;display:block}
-.who{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;max-width:760px}
-.who .mark{width:64px;height:64px;background:var(--ink);color:var(--gold2);font-family:'Archivo Narrow',Arial,sans-serif;font-weight:700;letter-spacing:2px;display:flex;align-items:center;justify-content:center}
-.proof{background:var(--ink);color:#fff;padding:34px 36px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
-.proof h3{font-size:26px}.proof p{color:#C9CDD3;max-width:560px}
-@media(max-width:860px){.hero,.two{grid-template-columns:1fr;gap:28px}.pts{grid-template-columns:1fr}.pts div{border-right:0;border-bottom:1px solid var(--rule)}}
+a{color:var(--gold)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,.num{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.5px}
+h1{font-size:clamp(34px,4.6vw,58px);line-height:1.05;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,#F3D27A,#E0B04A 45%,#B8862A);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(26px,3.2vw,40px);line-height:1.1;font-weight:800;margin-bottom:14px}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.mut{color:var(--mut)}
+.btn{display:inline-block;background:linear-gradient(180deg,#F0C35E,#D39C2C);color:#1A1306;font-weight:800;text-decoration:none;padding:17px 30px;font-size:16px;letter-spacing:.3px;box-shadow:0 10px 30px rgba(224,176,74,.25)}
+.btn:hover{filter:brightness(1.06)}
+nav{position:absolute;top:0;left:0;right:0;z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-family:Unbounded,sans-serif;font-weight:800;letter-spacing:3px;color:#fff;text-decoration:none;font-size:20px}
+.live{font-size:13px;color:var(--mut)}.live b{color:var(--green)}
+.dot{display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%;margin-right:6px;box-shadow:0 0 0 4px rgba(79,209,139,.15);animation:p 2s infinite}
+@keyframes p{50%{box-shadow:0 0 0 8px rgba(79,209,139,0)}}
+.hero{position:relative;padding:110px 0 70px;background:radial-gradient(1200px 600px at 85% 10%,rgba(224,176,74,.16),transparent 60%),linear-gradient(180deg,rgba(13,15,18,.55),var(--bg) 92%),url(img/hero-gold.jpg) center/cover}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.lead{font-size:20px;color:#D7D3CA;margin:20px 0 22px;max-width:560px}
+.ticks{list-style:none;margin:0 0 26px}
+.ticks li{padding:6px 0 6px 32px;position:relative;color:#E4E0D7}
+.ticks li:before{content:"";position:absolute;left:0;top:11px;width:20px;height:20px;background:var(--gold);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/></svg>") center/contain no-repeat}
+.proofrow{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.proofrow .face{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.proofrow b{color:var(--text)}
+.card{background:var(--paper);color:#14181F;padding:22px 20px 14px;box-shadow:0 30px 80px rgba(0,0,0,.55);position:relative}
+.card .cover{margin:-70px auto 10px;width:78%;transform:rotate(-2deg);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.card .ftitle{font-family:Unbounded,sans-serif;font-weight:800;font-size:20px;line-height:1.2;text-align:center;margin:6px 0 2px}
+.card .fsub{text-align:center;font-size:14px;color:#5B5F66;margin-bottom:6px}
+.card .fnote{font-size:12px;color:#6B6F76;text-align:center;padding:6px 0 2px}
+.sender-form-field{min-height:210px}
+section{padding:84px 0}
+.band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.stat{background:var(--card);border:1px solid var(--line);padding:20px}
+.stat .num{font-size:34px;font-weight:800;color:var(--gold);line-height:1.1}
+.stat span{display:block;font-size:13px;color:var(--mut);margin-top:6px}
+.pgrid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
+.panel{background:var(--card);border:1px solid var(--line);padding:22px}
+.panel h3{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:14px}
+#curve{width:100%;height:240px;display:block}
+.win{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.win:last-child{border-bottom:0}
+.win .l{font-size:14px;color:var(--mut)}.win .l b{display:block;color:var(--text);font-size:15px}
+.win .r{font-family:Unbounded,sans-serif;font-weight:800;font-size:24px;color:var(--green)}
+.fine{font-size:13px;color:var(--mut);margin-top:16px}
+.pages{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.pages img{width:230px;flex:0 0 auto;scroll-snap-align:start;box-shadow:0 16px 40px rgba(0,0,0,.5);transition:transform .25s}
+.pages img:hover{transform:translateY(-6px)}
+.learn{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:34px}
+.learn div{background:var(--card);border:1px solid var(--line);padding:20px 22px;border-left:3px solid var(--gold)}
+.learn b{display:block;font-size:17px;margin-bottom:4px}
+.learn p{font-size:15px;color:var(--mut)}
+.story{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:center}
+.story img{width:100%;filter:contrast(1.05)}
+.story p{margin-bottom:14px;color:#D7D3CA;font-size:18px}
+.sig{font-family:Unbounded,sans-serif;font-weight:600;color:var(--gold);margin-top:8px}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.who div{background:var(--card);border:1px solid var(--line);padding:24px}
+.who h3{font-size:18px;margin-bottom:10px}
+.who ul{list-style:none}.who li{padding:6px 0 6px 22px;position:relative;color:#D7D3CA;font-size:16px}
+.who li:before{content:"→";position:absolute;left:0;color:var(--gold)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--gold);font-size:22px}
+.faq details[open] summary:after{content:"−"}
+.faq p{color:var(--mut);margin-top:10px;font-size:16px}
+.final{text-align:center;background:radial-gradient(800px 400px at 50% 0,rgba(224,176,74,.18),transparent 70%),url(img/bars.jpg) center/cover;position:relative}
+.final:before{content:"";position:absolute;inset:0;background:rgba(13,15,18,.78)}
+.final .wrap{position:relative}
+footer{padding:34px 0;font-size:13px;color:var(--mut);border-top:1px solid var(--line)}
+footer a{color:var(--text)}
+.sticky{display:none}
+@media(max-width:900px){.hgrid,.pgrid,.story,.who,.learn{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding-top:90px}.card{margin-top:70px}.story img{max-width:360px}
+.sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(13,15,18,.94);border-top:1px solid var(--line);z-index:9}.sticky .btn{display:block;text-align:center;padding:14px}}
 </style>
 <script>(function(s,e,n,d,er){s['Sender']=er;s[er]=s[er]||function(){(s[er].q=s[er].q||[]).push(arguments)},s[er].l=1*new Date();s[er].on=function(event,callback){s[er].listeners=s[er].listeners||{};(s[er].listeners[event]=s[er].listeners[event]||[]).push(callback)};var a=e.createElement(n),m=e.getElementsByTagName(n)[0];a.async=1;a.src=d;m.parentNode.insertBefore(a,m)})(window,document,'script','https://cdn.sender.net/accounts_resources/universal.js','sender');sender('75d7088f0a4317')</script>
 </head><body>
-<nav><a href="/">WFX</a><span>Free guide</span></nav>
-<div class="wrap">
-<div class="hero">
+<nav><div class="wrap"><a class="logo" href="/">WFX</a><div class="live"><span class="dot"></span>Live account <b data-s="gain">+897%</b> on Myfxbook</div></div></nav>
+
+<header class="hero"><div class="wrap hgrid">
 <div>
-<div class="kicker">The Gold Playbook · free</div>
-<h1>Gold moves ten times more than it used to. Trade it like it.</h1>
-<p class="lead">In 2017 gold's average day covered about $11. In 2026 it's over $120. The lot sizes, stops and habits that worked back then are how most gold accounts get blown now.</p>
-<div class="pts"><div><b>~$11</b><span>average day, 2017</span></div><div><b>$120</b><span>average day, 2026</span></div><div><b>10x</b><span>more movement</span></div></div>
-<p class="cap" style="margin-top:8px">2026 through 22 Oct. Sources: Macquarie via World Gold Council; MQL5 daily-bar study.</p>
+<span class="kick">Free gold trading guide</span>
+<h1>The lot size mistake that's blowing <em>gold accounts in 2026</em></h1>
+<p class="lead">Gold's average day went from $11 in 2017 to over $120 this year. Same chart, same lot, ten times the risk. The Gold Playbook shows you how to size, stop and trade gold for the market it is now.</p>
+<ul class="ticks">
+<li>The one-line lot formula that keeps a $100 gold day from wiping you out</li>
+<li>Why the strategies I copy use wide stops and still lose small</li>
+<li>The 5 US releases that move gold most, and what to do on those days</li>
+<li>An 8-point checklist to run before your first trade every morning</li>
+</ul>
+<div class="proofrow"><img class="face" src="img/lucas.jpg" alt="Lucas Wendling"><div><b>Lucas Wendling</b> · trading gold since 2015<br>Every trade live on Myfxbook</div></div>
 </div>
-<div>
-<img src="img/e0-ebook.jpg" alt="The Gold Playbook" width="1120" height="630" style="margin-bottom:18px;border:1px solid var(--rule)">
-<div class="formbox" id="get"><div style="text-align:left" class="sender-form-field" data-sender-form-id="2472275a25a6136deJy"></div></div>
-<p class="formnote">Free PDF plus a 5-day email lesson. No spam, unsubscribe any time.</p>
+<div id="get">
+<div class="card">
+<img class="cover" src="img/page1.jpg" alt="The Gold Playbook cover">
+<div style="text-align:left" class="sender-form-field" data-sender-form-id="2472275a25a6136deJy"></div>
+<div class="fnote">Plus a 5-day email lesson on gold. Unsubscribe any time.</div>
 </div>
 </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<span class="kick">Live results</span>
+<h2>The account behind the guide</h2>
+<p class="mut" style="max-width:640px">Real money, real broker, verified by Myfxbook. Pulled from Myfxbook every hour.</p>
+<div class="stats">
+<div class="stat"><div class="num" data-s="gain">+897%</div><span>gain since <span data-s="since">27 Nov</span></span></div>
+<div class="stat"><div class="num" data-s="pf">5.24</div><span>profit factor</span></div>
+<div class="stat"><div class="num" data-s="win">63%</div><span>winning trades</span></div>
+<div class="stat"><div class="num" data-s="best">+86%</div><span>best single trade</span></div>
 </div>
-<hr class="rule">
-<section><div class="wrap two">
-<div><div class="kicker">Why this guide</div><h2>The market changed. Most traders didn't.</h2>
-<p>A payroll release that moved gold 2,000 points used to be the talk of the week. Today that's an ordinary morning. Same chart, same lot, several times the risk.</p><p style="margin-top:14px">The Gold Playbook is short on purpose. It covers what actually decides whether a gold account survives: how big the trade is, where the stop goes, and what you do when US data comes out.</p></div>
-<div><img src="img/d1-range-by-year.png" alt="Gold average daily range by year" width="1120" height="640" style="border:1px solid var(--rule)"></div>
+<div class="pgrid">
+<div class="panel"><h3>Account growth</h3><svg id="curve" viewBox="0 0 600 240" preserveAspectRatio="none"></svg></div>
+<div class="panel"><h3>Biggest recent wins</h3><div id="wins">
+<div class="win"><div class="l"><b>XAUUSD Sell</b>10 Dec</div><div class="r">+85.7%</div></div>
+<div class="win"><div class="l"><b>XAUUSD Sell</b>10 Dec</div><div class="r">+55.4%</div></div>
+<div class="win"><div class="l"><b>XAUUSD Sell</b>8 Dec</div><div class="r">+27.2%</div></div>
+</div></div>
+</div>
+<p class="fine">Results in % of the account. <a href="https://wendlingfx.com/track-record">Full statement on Myfxbook →</a> Past results do not guarantee future results.</p>
 </div></section>
-<section class="band"><div class="wrap two" style="align-items:start">
-<div><div class="kicker">What's inside</div><h2>Seven short chapters</h2><p class="muted">Read it in twenty minutes. Keep the checklist next to your chart.</p><p style="margin-top:24px"><a class="btn" href="#get">Get the Playbook free</a></p></div>
-<ol class="toc">
-<li><div><b>Why gold is different</b>What a $1 move costs you per lot, and why EURUSD habits fail here.</div></li>
-<li><div><b>The three sessions</b>Asia, London, New York and the rollover, in GMT.</div></li>
-<li><div><b>News that moves gold</b>The US releases to have on screen every week.</div></li>
-<li><div><b>Sizing gold correctly</b>The one formula: lot = risk ÷ (stop × 100).</div></li>
-<li><div><b>Seven mistakes that blow gold accounts</b>None of them is about strategy.</div></li>
-<li><div><b>Gold on prop firms</b>The rules to check before day one.</div></li>
-<li><div><b>Daily checklist</b>Eight boxes before the first trade.</div></li>
-</ol>
-</div></section>
+
 <section><div class="wrap">
-<div class="who"><div class="mark">WFX</div><div><div class="kicker">Who's writing</div><h2>Lucas Wendling</h2><p>I've traded gold since 2015 and blew more than one account along the way, almost always by underestimating how far gold can move. Today WFX copies two gold strategies built for this market: pending breakout orders, wide fixed stops, small lots.</p></div></div>
-<div class="proof" style="margin-top:44px"><div><h3>Every WFX trade is public.</h3><p>Wins and losses, fed by the broker to Myfxbook. Results are shown in %, never in money.</p></div><a class="btn" href="https://wendlingfx.com/track-record">See the track record</a></div>
+<span class="kick">Look inside</span>
+<h2>Short, practical, no theory</h2>
+<p class="mut" style="max-width:620px">Seven chapters you can read in twenty minutes, built around what actually decides whether a gold account survives.</p>
+<div class="pages" style="margin-top:26px">
+<img src="img/page2.jpg" alt="Playbook page"><img src="img/page4.jpg" alt="Playbook page"><img src="img/page5.jpg" alt="Playbook page"><img src="img/page7.jpg" alt="Playbook page"><img src="img/page9.jpg" alt="Playbook page">
+</div>
+<div class="learn">
+<div><b>Why a $80 stop can be safer than a $10 one</b><p>It's the lot that decides the risk, not the distance. The formula is on one line.</p></div>
+<div><b>The sessions, in your own clock</b><p>Asia, London, New York and the rollover, and what gold usually does in each.</p></div>
+<div><b>News days without panic</b><p>The releases to have on screen every week and how to size around them.</p></div>
+<div><b>Prop firm challenges</b><p>The five rules to check before day one, and why your own daily limit should be half of theirs.</p></div>
+</div>
+<p style="margin-top:34px"><a class="btn" href="#get">Send me the Playbook</a></p>
 </div></section>
-<footer><div class="wrap">Wendling FX · Dois Irmãos, Brazil · <a href="mailto:lucas@wendlingfx.com">lucas@wendlingfx.com</a> · <a href="/privacy/">Privacy</a><br>Trading gold and other leveraged products carries a high risk of losing money. Past results do not guarantee future results. Nothing on this page is financial advice.</div></footer></body></html>
+
+<section class="band"><div class="wrap story">
+<img src="img/lucas.jpg" alt="Lucas Wendling">
+<div>
+<span class="kick">Why I wrote it</span>
+<h2>I learned this the expensive way</h2>
+<p>I've traded gold since 2015. I blew more than one account along the way, and almost every time it was the same story: I underestimated how far gold can move.</p>
+<p>Back then a payroll day that moved gold 2,000 points was something people talked about all week. Today gold does that before lunch. The lot that felt safe a few years ago is now several times the risk.</p>
+<p>So I changed how I size everything, and at WFX we copy two gold strategies built for this market: pending breakout orders, wide fixed stops, small lots. The Playbook is the short version of that, free.</p>
+<div class="sig">Lucas Wendling</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<span class="kick">Is it for you</span>
+<h2>Made for traders who already trade gold</h2>
+<div class="who">
+<div><h3>Grab it if you</h3><ul><li>Trade XAUUSD and keep giving back your wins</li><li>Have had a gold trade wipe a week of profit</li><li>Are on a prop firm challenge, or about to start one</li><li>Size by feel instead of by the stop</li></ul></div>
+<div><h3>Skip it if you</h3><ul><li>Want a signal to copy without understanding it</li><li>Are looking for a get-rich-quick system</li><li>Don't trade gold and don't plan to</li></ul></div>
+</div>
+<div class="faq" style="margin-top:50px;max-width:820px">
+<details><summary>Is it really free?</summary><p>Yes. You give your email, the PDF arrives in a couple of minutes, followed by five short lessons. Unsubscribe with one click whenever you want.</p></details>
+<details><summary>Do I need experience?</summary><p>It's written for people who already place trades on gold. If you've never opened a trade, start with a demo account first.</p></details>
+<details><summary>What happens after I sign up?</summary><p>The Playbook comes right away. Then one email a day for five days: volatility, the two habits that blow accounts, sizing, entries and news days. After that, occasional emails about WFX.</p></details>
+<details><summary>Are the results on this page real?</summary><p>Yes. They come from a live account verified by Myfxbook and update every hour. The full statement is one click away.</p></details>
+</div>
+</div></section>
+
+<section class="final"><div class="wrap">
+<span class="kick">Free</span>
+<h2>Trade gold for the market it is now</h2>
+<p class="mut" style="margin:0 auto 26px;max-width:520px">The Playbook, the lot formula and the daily checklist. In your inbox in two minutes.</p>
+<a class="btn" href="#get">Get the Gold Playbook</a>
+</div></section>
+
+<footer><div class="wrap">Wendling FX · Dois Irmãos, Brazil · <a href="mailto:lucas@wendlingfx.com">lucas@wendlingfx.com</a> · <a href="/privacy/">Privacy</a><br>Trading gold and other leveraged products carries a high risk of losing money. Past results do not guarantee future results. Nothing on this page is financial advice.</div></footer>
+<div class="sticky"><a class="btn" href="#get">Get the free Playbook</a></div>
+
+<script>
+const fmtD=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const set=(k,v)=>document.querySelectorAll('[data-s="'+k+'"]').forEach(e=>e.textContent=v);
+fetch('/data/stats.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
+ set('gain','+'+Math.round(s.gain)+'%');set('pf',s.profitFactor.toFixed(2));set('win',Math.round(s.winRate)+'%');
+ set('best','+'+Math.round(s.bestTrade)+'%');set('since',fmtD(s.since));}).catch(()=>{});
+fetch('/data/closed-trades.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ const w=d.trades.filter(t=>t.pct>0).sort((a,b)=>b.pct-a.pct).slice(0,3);
+ if(w.length) document.getElementById('wins').innerHTML=w.map(t=>'<div class="win"><div class="l"><b>'+t.symbol+' '+t.side+'</b>'+fmtD(t.closed)+'</div><div class="r">+'+t.pct.toFixed(1)+'%</div></div>').join('');}).catch(()=>{});
+function draw(p){const W=600,H=240,pad=8,ys=p.map(x=>x.g),mn=Math.min(0,...ys),mx=Math.max(...ys);
+ const X=i=>pad+i*(W-2*pad)/(p.length-1),Y=v=>H-pad-(v-mn)*(H-2*pad)/(mx-mn||1);
+ const d=p.map((x,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(x.g).toFixed(1)).join(' ');
+ document.getElementById('curve').innerHTML='<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0B04A" stop-opacity=".45"/><stop offset="1" stop-color="#E0B04A" stop-opacity="0"/></linearGradient></defs>'+
+ '<path d="'+d+' L'+X(p.length-1)+' '+(H-pad)+' L'+X(0)+' '+(H-pad)+' Z" fill="url(#g)"/><path d="'+d+'" fill="none" stroke="#E0B04A" stroke-width="3" vector-effect="non-scaling-stroke"/>';}
+fetch('/data/curve.json',{cache:'no-store'}).then(r=>r.json()).then(c=>draw(c.points)).catch(()=>draw([{g:0},{g:195},{g:222},{g:226},{g:172},{g:245},{g:542},{g:897}]));
+</script>
+</body></html>
