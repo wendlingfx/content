@@ -1,0 +1,94 @@
+{
+ "slug": "six-risk-management-tools-and-what-each-one-costs",
+ "title": "Six risk management tools, and what each one costs you",
+ "date": "2026-12-15",
+ "dek": "Every way of controlling risk takes something in return. Here is what six common tools do, what they cost, and who they suit.",
+ "image": "site/blog/six-risk-management-tools-and-what-each-one-costs/chart.png",
+ "image_alt": "Bar chart: value per pip that keeps the loss at $200 with stops of 20, 30, 50, 80 and 100 pips",
+ "sections": [
+  {
+   "h": "1. Position sizing",
+   "p": [
+    "Size comes first because it works even when everything else fails. Decide how much of the account one trade may lose, then let the stop distance set the position. A common version is the 2% rule: on a $10,000 account, no trade may lose more than $200. With a 50 pip stop, that means $4 per pip.",
+    "The cost: good trades feel small, and the maths is only as honest as your stop. A gap or slippage can push the real loss past the plan. It suits everyone. We walk through the steps in [how to size a trade](/blog/how-to-size-a-trade-with-the-fusion-calculators/)."
+   ]
+  },
+  {
+   "h": "2. Trailing stops",
+   "p": [
+    "A trailing stop follows the trade as it moves your way. Say you buy EUR/USD at 1.1000 with a stop at 1.0950. The price climbs and you raise the stop to 1.0975. If the market turns, you lose 25 pips instead of 50.",
+    "The cost: normal noise can take you out before the move happens. Trail too early and you swap a few full losses for many small ones. It fits momentum trades better than slow, choppy ones."
+   ]
+  },
+  {
+   "h": "3. Risk to reward",
+   "p": [
+    "Before entering, compare what you can lose with what you can reasonably make. At 2:1, a 50 pip stop needs a 100 pip target. One winner then pays for two losers, so break-even sits at a 33.3% win rate. Win 40% of the time and the average trade makes 0.2 times the amount risked, before costs.",
+    "The cost: a target is not a forecast. Writing 3:1 on a ticket does not make the price travel that far, and a distant target usually lowers the win rate. This one suits swing and position traders."
+   ]
+  },
+  {
+   "h": "4. Hedging",
+   "p": [
+    "Hedging means opening a second position that offsets part of the first. The textbook case is buying EUR/USD and selling GBP/USD, so that a broad dollar move hurts one side and helps the other.",
+    "Look at what is left, though. With equal dollar amounts, the dollar cancels out and you are long the euro against the pound. The risk did not vanish, it changed name. You also pay two spreads and cap part of the upside. Leave it alone unless you can say exactly what you still hold."
+   ]
+  },
+  {
+   "h": "5. Diversification",
+   "p": [
+    "Three EUR/USD positions are one idea at triple size. Splitting the same risk across EUR/USD, AUD/JPY and gold gives a single bad call less power over the account.",
+    "How much it helps depends on correlation, meaning how closely the markets move together. With three equal positions and no correlation, combined risk falls to about 58% of what one position would carry. At a correlation of 0.9 it stays near 97%. Correlations can also jump in a global shock, just when you want the protection. Too many tiny positions, meanwhile, dilute the good ones."
+   ]
+  },
+  {
+   "h": "6. Mental rules",
+   "p": [
+    "These are limits on you, not on the market: stop for the day after three losses, or take no new trades after a set weekly loss. They exist because judgement gets worse after a bad run, which is also when [losses start to cost more](/blog/drawdown-maths-why-losses-cost-more-than-they-look/).",
+    "The cost: you will sometimes sit out a good trade. Be more careful with daily profit targets. Chasing the last few dollars of a target creates the pressure the rule was meant to remove."
+   ]
+  },
+  {
+   "h": "Pulling it together",
+   "p": [
+    "You do not need all six. A scalper may live on fixed size, tight stops and a daily loss limit. A swing trader gets more from risk to reward and diversification. Sizing belongs in both. Pick your mix, put it in [a written plan](/blog/a-trading-plan-that-survives-volatility/), and keep it when the week goes badly. That is when most rules get dropped."
+   ]
+  },
+  {
+   "h": "If you copy a strategy",
+   "p": [
+    "Copying hands over the entries and exits, not the responsibility for risk. You still choose how much money to allocate and how large the copied trades are compared with your balance. Check the deepest past drawdown and ask whether you could sit through a worse one.",
+    "Correlation counts here too. Two strategies that both trade gold may be one bet with two names. Decide the loss at which you would stop copying before you start, and write it down."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: Risk Management: A Practical Approach (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/risk-management-a-practical-approach"
+  }
+ ],
+ "figures": [
+  {
+   "image": "site/blog/six-risk-management-tools-and-what-each-one-costs/fig2.png",
+   "after": 2,
+   "alt": "Line chart: average result per trade by win rate at 1:1, 2:1 and 3:1 reward to risk, with break-even at 50%, 33.3% and 25%",
+   "image_url": "blog/six-risk-management-tools-and-what-each-one-costs/fig2.png"
+  },
+  {
+   "image": "site/blog/six-risk-management-tools-and-what-each-one-costs/fig3.png",
+   "after": 4,
+   "alt": "Line chart: combined risk of 1 to 10 equal positions at correlations of 0, 0.5 and 0.9",
+   "image_url": "blog/six-risk-management-tools-and-what-each-one-costs/fig3.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/six-risk-management-tools-and-what-each-one-costs/photo.jpg",
+  "alt": "Overhead view of a person writing in a notebook with one hand on a laptop",
+  "credit": "MJ Duford",
+  "credit_url": "https://unsplash.com/photos/person-is-working-on-a-laptop-and-writing-in-a-notebook-45u1mboQtQE",
+  "image_url": "blog/six-risk-management-tools-and-what-each-one-costs/photo.jpg"
+ },
+ "image_url": "blog/six-risk-management-tools-and-what-each-one-costs/photo.jpg",
+ "chart_url": "blog/six-risk-management-tools-and-what-each-one-costs/chart.png"
+}

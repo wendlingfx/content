@@ -295,5 +295,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-14.png",
     "caption": "No edge today, so no risk today.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "blog-six-risk-management-tools-and-what-each-one-costs",
+    "due": "2026-12-15T15:00:00Z",
+    "type": "text",
+    "caption": "Six risk management tools, and what each one costs you\n\nEvery way of controlling risk takes something in return. Here is what six common tools do, what they cost, and who they suit.\n\nRead: https://wendlingfx.com/blog/six-risk-management-tools-and-what-each-one-costs/"
   }
 ]
