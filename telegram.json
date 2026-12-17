@@ -315,5 +315,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-16.png",
     "caption": "Waiting for the right setup is a skill.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "blog-five-mistakes-new-gold-traders-make",
+    "due": "2026-12-17T15:00:00Z",
+    "type": "text",
+    "caption": "Five mistakes new gold traders make, with the numbers\n\nGold covers more ground in a day than any major pair. Here is where beginners get caught, measured on recent hourly data.\n\nRead: https://wendlingfx.com/blog/five-mistakes-new-gold-traders-make/"
   }
 ]

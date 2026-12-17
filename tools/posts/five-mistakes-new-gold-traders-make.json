@@ -1,0 +1,107 @@
+{
+ "slug": "five-mistakes-new-gold-traders-make",
+ "title": "Five mistakes new gold traders make, with the numbers",
+ "date": "2026-12-17",
+ "dek": "Gold covers more ground in a day than any major pair. Here is where beginners get caught, measured on recent hourly data.",
+ "image": "site/blog/five-mistakes-new-gold-traders-make/chart.png",
+ "image_alt": "Bar chart: average daily range of gold (2.9%) against the Dow Jones, the DAX and four currency pairs (0.5% to 1.9%)",
+ "sections": [
+  {
+   "h": "",
+   "p": [
+    "Gold attracts new traders for the same reason it wipes them out: it moves. Across the 30 daily bars from November 2 to December 11, its average high to low range was 2.9% of the price. EUR/USD managed 0.6%.",
+    "So a position that feels normal on a currency pair is more than four times as jumpy on gold. Most of the mistakes below start there."
+   ]
+  },
+  {
+   "h": "1. Trading too big, with a stop too close",
+   "p": [
+    "These two usually arrive together. The trader wants size, so the stop gets squeezed until the size looks affordable. Then ordinary movement takes the trade out, and the idea was often fine.",
+    "We tested this on our hourly data. A stop $10 from entry would have been touched within four hours 67% of the time, averaging buys and sells. At $30 it was 27%. That does not make $30 the right number. It shows how much room gold uses while doing nothing special.",
+    "Set the stop where the idea fails, then cut the size to fit. If you can lose $100 and the stop is $30 away, you can hold about 3.3 ounces. The same steps work for any market, and we go through them in [how to size a trade](/blog/how-to-size-a-trade-with-the-fusion-calculators/)."
+   ]
+  },
+  {
+   "h": "2. Chasing every move",
+   "p": [
+    "A $30 candle prints, you were not in it, and the next entry is pure fear of missing out. The opposite version happens in slow hours, when boredom turns a flat range into a setup.",
+    "Activity is uneven. In our sample the widest hours were 8am to 10am in New York, plus one that surprises people: 8pm New York, which is 9am in Shanghai. From 2pm New York onward the typical hour was about a third of that. The sample is only eleven or twelve sessions, so check your own hours before you rely on it."
+   ]
+  },
+  {
+   "h": "3. Treating a data release as obvious",
+   "p": [
+    "Inflation, jobs and Fed decisions widen spreads and stretch candles. The bigger trap is thinking that the number tells you the direction.",
+    "Take December 9. The Fed raised rates, which the textbook calls bad for gold. Price fell about $66 from where it opened that hour. By the end of the next hour it was $67 above that same open. The following day it lost 3.9%. Anyone who sold the headline was right, then wrong, then right again, probably without a position by the end. What counts is how the result compares with expectations, as we covered in [why FX moves before the news](/blog/why-fx-moves-before-the-news/)."
+   ]
+  },
+  {
+   "h": "4. Reading the chart and ignoring the rest",
+   "p": [
+    "Gold is priced in dollars and pays no interest, so the dollar and Treasury yields matter to it every day. Inflation expectations, risk appetite and geopolitics sit on top.",
+    "A clean bullish pattern while yields jump and the dollar rallies is a weaker setup than it looks. You do not need a macro forecast. You need to know, before entering, whether those two are helping or fighting you. The link is loose, and some days gold and yields rise together."
+   ]
+  },
+  {
+   "h": "5. Letting the last candle decide",
+   "p": [
+    "One big red candle and the trade gets closed early. Price nears the stop and the stop gets moved. A loss lands, and the next trade is bigger, to win it back.",
+    "Each of those swaps a plan for a feeling. Write down the price that proves you wrong before you enter, and leave it there. Our piece on [invalidation](/blog/how-to-know-when-a-trade-is-wrong/) shows how to pick it."
+   ]
+  },
+  {
+   "h": "What keeps you in the game",
+   "p": [
+    "No entry method fixes these five. Smaller size, a stop that respects the range, fewer trades and a fixed daily loss limit do most of the work. The aim is to still have an account when a good setup turns up."
+   ]
+  },
+  {
+   "h": "If you copy a strategy",
+   "p": [
+    "Check how much of it is gold. A strategy that trades mostly XAU/USD will swing more than one built on major pairs, even when both use the same lot size. Look at its typical stop distance and its worst past drawdown, then choose your allocation from those and not from its best month.",
+    "The fifth mistake applies to copiers too. Pausing after a loss and coming back after a win is the same habit with fewer clicks."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: The Most Common Mistakes New Gold Traders Make (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/common-mistakes-for-new-gold-traders"
+  },
+  {
+   "title": "Wendling FX market data: daily bars, November 2 to December 11, 2026",
+   "url": "https://wendlingfx.com/data/market.json"
+  },
+  {
+   "title": "Wendling FX market data: hourly gold bars, November 26 to December 11, 2026",
+   "url": "https://wendlingfx.com/data/market-h1.json"
+  },
+  {
+   "title": "Advisor Perspectives: Fed's interest rate decision, December 9, 2026",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=real-estate"
+  }
+ ],
+ "figures": [
+  {
+   "image": "site/blog/five-mistakes-new-gold-traders-make/fig2.png",
+   "after": 1,
+   "alt": "Bar chart: share of entries where gold moved against the trade by $5 to $60 within four hours, from 83% at $5 to 6% at $60",
+   "image_url": "blog/five-mistakes-new-gold-traders-make/fig2.png"
+  },
+  {
+   "image": "site/blog/five-mistakes-new-gold-traders-make/fig3.png",
+   "after": 2,
+   "alt": "Bar chart: median hourly range of gold by New York hour, with peaks at 8pm, 8am and 9am",
+   "image_url": "blog/five-mistakes-new-gold-traders-make/fig3.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/five-mistakes-new-gold-traders-make/photo.jpg",
+  "alt": "Close view of stacked 200 gram gold bars",
+  "credit": "Jingming Pan",
+  "credit_url": "https://unsplash.com/photos/stacked-gold-bullion-bars-iYsrkq5qq0Q",
+  "image_url": "blog/five-mistakes-new-gold-traders-make/photo.jpg"
+ },
+ "image_url": "blog/five-mistakes-new-gold-traders-make/photo.jpg",
+ "chart_url": "blog/five-mistakes-new-gold-traders-make/chart.png"
+}
