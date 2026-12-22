@@ -103,5 +103,12 @@
     "date": "2026-12-17",
     "dek": "Gold covers more ground in a day than any major pair. Here is where beginners get caught, measured on recent hourly data.",
     "image_url": "blog/five-mistakes-new-gold-traders-make/photo.jpg"
+  },
+  {
+    "slug": "backtesting-what-it-proves",
+    "title": "Backtesting: what it proves, and where it lies to you",
+    "date": "2026-12-22",
+    "dek": "A backtest is the cheapest way to kill a bad idea. It is also very good at flattering one. Here is how to tell which you are looking at.",
+    "image_url": "blog/backtesting-what-it-proves/photo.jpg"
   }
 ]

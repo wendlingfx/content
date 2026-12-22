@@ -1,0 +1,96 @@
+{
+ "slug": "backtesting-what-it-proves",
+ "title": "Backtesting: what it proves, and where it lies to you",
+ "date": "2026-12-22",
+ "dek": "A backtest is the cheapest way to kill a bad idea. It is also very good at flattering one. Here is how to tell which you are looking at.",
+ "image": "site/blog/backtesting-what-it-proves/chart.png",
+ "image_alt": "Chart: the range of win rates a true 50% strategy can show by chance, from 32% to 68% over 30 trades down to 47% to 53% over 1,000 trades",
+ "figures": [
+  {
+   "image": "site/blog/backtesting-what-it-proves/fig2.png",
+   "after": 2,
+   "alt": "Bar chart: 1 pip of round trip costs takes 50% of a 2 pip edge, 20% of 5 pips, 10% of 10 pips, 4% of 25 pips and 2% of 50 pips",
+   "image_url": "blog/backtesting-what-it-proves/fig2.png"
+  },
+  {
+   "image": "site/blog/backtesting-what-it-proves/fig3.png",
+   "after": 3,
+   "alt": "Line chart: the chance that at least one rule with no edge passes a 5% test by luck rises from 5% with one rule to 64% with 20 and 99% with 100",
+   "image_url": "blog/backtesting-what-it-proves/fig3.png"
+  }
+ ],
+ "photo": {
+  "image": "site/blog/backtesting-what-it-proves/photo.jpg",
+  "alt": "A trader checks numbers on a phone calculator next to handwritten notes, with candlestick charts on the monitor above",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/person-using-calculator-at-desk-with-computer-charts-Jfm-icueJUU",
+  "image_url": "blog/backtesting-what-it-proves/photo.jpg"
+ },
+ "sections": [
+  {
+   "h": "",
+   "p": [
+    "Backtesting means running a set of trading rules over past prices to see how they would have done. No money at risk, no waiting months for live results. You find out in an afternoon whether an idea survived the last few years or fell apart.",
+    "That speed is the appeal and the danger. A backtest only answers the question you asked it, on the data you gave it, under the assumptions you made. Get any of those wrong and the equity curve still looks great. It just stops meaning anything.",
+    "Start with the most ignored number in any report: how many trades it contains. A rule that really wins half the time can show anything from 32% to 68% over 30 trades by pure chance. It takes about 1,000 trades to narrow that to 47% to 53%."
+   ]
+  },
+  {
+   "h": "What a backtest can tell you",
+   "p": [
+    "Used properly, it gives you four things. First, a free first filter. If a moving average and RSI system on AUD/USD could not make money across five years of trends, ranges and spikes, you have saved yourself the tuition of finding out live.",
+    "Second, a profile of behaviour. Win rate, average win against average loss, the deepest drawdown and how the rules did in each type of market. Many trend systems earn their keep in a few strong runs and bleed slowly in sideways months. Better to know that before the sideways months arrive. The [maths of drawdowns](/blog/drawdown-maths-why-losses-cost-more-than-they-look/) explains why that bleed matters more than it looks.",
+    "Third, a view of hidden costs. Poor entries, exits that give back too much, and spreads or commissions that quietly eat the edge. Sometimes the fix is a cheaper account or a smaller size, not a new strategy.",
+    "Fourth, conviction you have earned. If the rules held up through stress periods such as the 2008 financial crisis or the Brexit referendum in 2016, you are less likely to abandon them after three losing days."
+   ]
+  },
+  {
+   "h": "How to run one that means something",
+   "p": [
+    "Data first. Results are only as good as the prices behind them. You want bid and ask, realistic spreads, and the quiet, illiquid hours as well as the busy ones. For a cross like AUD/NZD, the thin and jumpy periods belong in the sample as much as the busy ones.",
+    "Then the period and the chart. Fusion suggests at least ten years of data for a long term strategy. Day traders usually test on 1 or 5 minute charts, swing traders on daily or weekly. Whatever you choose, the sample has to include more than one kind of market.",
+    "Costs are where most backtests cheat. Spread, commission and slippage per round trip barely matter to a trade that targets 50 pips. On a scalp that makes 2 pips gross, the same 1 pip of costs takes half the profit. Swing traders have their own leak: overnight swap, charged every night a position stays open. Slippage on stops is real, and [each order type fails in its own way](/blog/every-order-type-and-where-each-one-fails/).",
+    "Finally, test the risk rules, not just the entries. Move the stop a little, change the target, and check whether the results hold or collapse. Size every trade as a fixed percentage of the account, the same way you would live. We go through that calculation in [how to size a trade](/blog/how-to-size-a-trade-with-the-fusion-calculators/)."
+   ]
+  },
+  {
+   "h": "Curve fitting: when the backtest learns the past by heart",
+   "p": [
+    "Tweak a strategy enough times and it will fit history perfectly. Change a period from 14 to 17, add a filter for Tuesdays, skip one bad month. Each change improves the past and does nothing for the future. A system tuned until it shines on EUR/NZD often fails on the next pair, or the next year.",
+    "The statistics are unforgiving. If you test 20 variations that have no real edge, the chance that at least one passes a standard 5% significance test by luck alone is about 64%. At 100 variations it is 99%. The winner is real in the report and imaginary in the market.",
+    "Aim for rules that work reasonably well across many pairs, periods and settings, not the setting that made the most money on one."
+   ]
+  },
+  {
+   "h": "Where backtests mislead",
+   "p": [
+    "Market conditions. A test that only covers one regime, say a long calm trend, tells you nothing about high volatility or thin holiday markets. Check each type separately.",
+    "Psychology. A backtest never hesitates, never skips a signal after a losing run and never closes early out of fear. You will. Forward testing, meaning trading the rules in real time on a demo account, shows how you and the execution actually behave, with real slippage and delays.",
+    "Skipping that step. Going straight from a good backtest to full size is where a lot of these projects end. Run it forward first, at small size or on demo.",
+    "Your own bias. Once you like an idea, you start choosing the periods and pairs that support it. Test the data you expect to hurt the strategy, not just the data that flatters it."
+   ]
+  },
+  {
+   "h": "Making it a habit",
+   "p": [
+    "A backtest is not a certificate you earn once. Markets change when central banks shift rates, when trade policy moves or when a government changes course. Re-run your tests after big shifts and every few months anyway.",
+    "Use the same process for new ideas: a new filter, a different exit, another way to scale out. Test it before it touches real money. Over time this builds a [trading plan](/blog/a-trading-plan-that-survives-volatility/) based on evidence rather than on how the last few trades felt, which is the best defence against revenge trading and impulse entries."
+   ]
+  },
+  {
+   "h": "If you copy a strategy instead of building one",
+   "p": [
+    "When you copy someone else, their history is your backtest, and the same questions apply. How many trades is it based on? Does it cover more than one kind of market? Is it a live record, or a simulation that never paid a real spread?",
+    "Copying also adds its own costs: a short delay between the provider's fill and yours, and possibly a different spread at your broker. A strategy that lives on tiny gains is hit hardest. And no history, live or simulated, guarantees what comes next. Size your copy so that the deepest drawdown on record, and a worse one, would still be survivable."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: The Power of Backtesting in Forex Trading (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/power-of-backtesting-in-forex"
+  }
+ ],
+ "image_url": "blog/backtesting-what-it-proves/photo.jpg",
+ "chart_url": "blog/backtesting-what-it-proves/chart.png"
+}
