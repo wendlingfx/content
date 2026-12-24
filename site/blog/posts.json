@@ -110,5 +110,12 @@
     "date": "2026-12-22",
     "dek": "A backtest is the cheapest way to kill a bad idea. It is also very good at flattering one. Here is how to tell which you are looking at.",
     "image_url": "blog/backtesting-what-it-proves/photo.jpg"
+  },
+  {
+    "slug": "seven-trading-mistakes",
+    "title": "Seven trading mistakes that keep showing up, and the fix for each",
+    "date": "2026-12-24",
+    "dek": "None of these are new. Traders still make them every week, and most come back to size, focus and rules.",
+    "image_url": "blog/seven-trading-mistakes/photo.jpg"
   }
 ]

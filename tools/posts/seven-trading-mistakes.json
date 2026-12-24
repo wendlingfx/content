@@ -1,0 +1,103 @@
+{
+ "slug": "seven-trading-mistakes",
+ "title": "Seven trading mistakes that keep showing up, and the fix for each",
+ "dek": "None of these are new. Traders still make them every week, and most come back to size, focus and rules.",
+ "date": "2026-12-24",
+ "image": "site/blog/seven-trading-mistakes/chart.png",
+ "image_alt": "Line chart: balance left after 20 straight losses is 82% at 1% risk per trade, 67% at 2%, 36% at 5% and 12% at 10%",
+ "photo": {
+  "image": "site/blog/seven-trading-mistakes/photo.jpg",
+  "alt": "Trading desk with candlestick charts on a monitor, a laptop and a tablet, next to a calculator and a keyboard",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/stock-charts-are-displayed-on-multiple-screens-VM_6EtTAfDQ",
+  "image_url": "blog/seven-trading-mistakes/photo.jpg"
+ },
+ "figures": [
+  {
+   "image": "site/blog/seven-trading-mistakes/fig2.png",
+   "after": 6,
+   "alt": "Bar chart: chance of a losing streak in 100 trades. A run of 5 or more losses happens 46% of the time at a 60% win rate and 81% at 50%",
+   "image_url": "blog/seven-trading-mistakes/fig2.png"
+  },
+  {
+   "image": "site/blog/seven-trading-mistakes/fig3.png",
+   "after": 7,
+   "alt": "Table of the seven mistakes, each paired with what to do instead",
+   "image_url": "blog/seven-trading-mistakes/fig3.png"
+  }
+ ],
+ "sections": [
+  {
+   "h": "",
+   "p": [
+    "Fusion Markets once published a list of the mistakes one of its staff had seen across tens of thousands of traders at several brokers. The list is a few years old and has not aged.",
+    "Here are the seven, tightened, with the numbers behind the first one worked out. It is the one that ends accounts."
+   ]
+  },
+  {
+   "h": "1. Trading too big for the account",
+   "p": [
+    "Leverage is like a fast car: having the power is fine, using it all the time is not. A lot of traders open every position near the margin limit, which leaves no room for the trade to move against them before it is closed for them.",
+    "The common advice is to risk no more than 1% of the account on any trade. The Fusion author wrote that more than half the traders they had watched routinely risked at least ten times that. The chart shows why that matters. Twenty losses in a row at 1% leave 82% of the balance. At 10% they leave 12%, and getting back to the start then needs a gain of more than 700% (the arithmetic is in [drawdown maths](/blog/drawdown-maths-why-losses-cost-more-than-they-look/)).",
+    "Decide the risk first, place the stop where the idea fails, then let the two set the size. The steps are in [how to size a trade](/blog/how-to-size-a-trade-with-the-fusion-calculators/)."
+   ]
+  },
+  {
+   "h": "2. Too many trades, too many markets",
+   "p": [
+    "Same mistake, different coat. A trader who is good at EUR/USD sees indices running and jumps in with no feel for how that market moves.",
+    "Banks used to run separate desks for the yen and for sterling for a reason. Specialists know their market's rhythm. A working limit is three to five instruments, and correlated ones are fine."
+   ]
+  },
+  {
+   "h": "3. Trading the headlines",
+   "p": [
+    "Trade the headline everyone else read and you are usually late. The useful question is what you know that the price has not already absorbed.",
+    "The Fusion piece uses Brexit as the example: analysts lined up to call for GBP/USD at parity, and the pound later recovered once the gloom faded. Prices often move before the news lands, which we covered in [why FX moves before the news](/blog/why-fx-moves-before-the-news/)."
+   ]
+  },
+  {
+   "h": "4. Skipping the demo",
+   "p": [
+    "Nobody flies before the lessons. A demo is where you learn the platform, the order types and your own habits for free.",
+    "Too long on demo has its own cost, though. Fake money does not teach you how a real loss feels. Running a demo next to a small live account covers both."
+   ]
+  },
+  {
+   "h": "5. Moving stops and targets",
+   "p": [
+    "A good entry with no exit plan is half a trade. The classic version: the trade runs your way, you push the target further out, and the move reverses before it gets there. The other version is dragging the stop away from a loss.",
+    "A stop also covers you while you are away from the screen or asleep. Set the exit before you enter, and change it only by a rule you wrote in advance, such as a trailing stop. Our guide to [knowing when a trade is wrong](/blog/how-to-know-when-a-trade-is-wrong/) goes through where a stop belongs."
+   ]
+  },
+  {
+   "h": "6. Ignoring psychology",
+   "p": [
+    "The author put it at 80% psychology and 20% strategy. That split is an opinion, not a measurement, but the point holds. Fear keeps you out of good entries. Greed keeps you in a winner too long.",
+    "Part of the fix is knowing what normal looks like. Losing streaks happen to sound strategies. At a 50% win rate, the chance of at least five losses in a row somewhere in 100 trades is 81%. Even at 60% it is 46%. If you expect the streak, you are less likely to break your rules when it comes."
+   ]
+  },
+  {
+   "h": "7. Trading without a strategy",
+   "p": [
+    "The 20% still has to exist. Can you say what your edge is and what its record looks like? If not, you are guessing with a stop loss.",
+    "Test before you commit size: a backtest, a demo, or micro lots on a live account. [Backtesting](/blog/backtesting-what-it-proves/) has its traps, but it beats finding out with the full position on. Write the rules into a [trading plan](/blog/a-trading-plan-that-survives-volatility/) you can check yourself against."
+   ]
+  },
+  {
+   "h": "If you copy a strategy instead",
+   "p": [
+    "Copying hands the entries and exits to someone else. It does not hand over mistake number one. Your copy settings decide how big each trade is relative to your balance, so check what risk the strategy takes per trade and what your multiplier does to it.",
+    "The streak maths applies too. A strategy with a real edge will still have runs of losses, and stopping the copy in the middle of one locks in the loss and gives up any recovery that follows. Decide in advance how deep a drawdown you will sit through, and size the copy to match. Past results do not guarantee future ones."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: The Seven Most Common Mistakes I've Observed Traders Make (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/the-seven-most-common-mistakes-ive-observed-traders-make"
+  }
+ ],
+ "image_url": "blog/seven-trading-mistakes/photo.jpg",
+ "chart_url": "blog/seven-trading-mistakes/chart.png"
+}

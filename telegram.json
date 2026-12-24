@@ -368,5 +368,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-23.png",
     "caption": "Patience is a position, not a pause.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "blog-seven-trading-mistakes",
+    "due": "2026-12-24T15:00:00Z",
+    "type": "text",
+    "caption": "Seven trading mistakes that keep showing up, and the fix for each\n\nNone of these are new. Traders still make them every week, and most come back to size, focus and rules.\n\nRead: https://wendlingfx.com/blog/seven-trading-mistakes/"
   }
 ]
