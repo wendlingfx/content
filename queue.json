@@ -1,374 +1,381 @@
 [
- {
-  "id": "v02",
-  "file": "wendlingfx-video02.mp4",
-  "text": "How copy trading works on cTrader: it runs on their servers, sizes to your account, you set your own loss limit, the fee is only on new profit, and you can stop anytime. #copytrading #ctrader #forex #trading",
-  "due": "2026-11-19T22:00:00Z"
- },
- {
-  "id": "v01b",
-  "file": "wendlingfx-video01b.mp4",
-  "text": "Live forex account. Every closed trade, wins and losses, in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-11-19T16:00:00Z"
- },
- {
-  "id": "v02b",
-  "file": "wendlingfx-video02b.mp4",
-  "replaces": "v02",
-  "text": "How copy trading works on cTrader: it runs on their servers, sizes to your account, you set your own loss limit, the fee is only on new profit, and you can stop anytime. #copytrading #ctrader #forex #trading",
-  "due": "2026-11-19T22:00:00Z"
- },
- {
-  "id": "card-day-2026-11-18",
-  "images": [
-   "media/cards/wendlingfx-day-2026-11-18.png"
-  ],
-  "due": "2026-11-19T12:30:00Z",
-  "text": "Daily close, Nov 18: +65% on the account. 12 trades closed, losses included. Verified on Myfxbook. #forex #trading #dailyclose"
- },
- {
-  "id": "howto-1",
-  "file": "wendlingfx-2026-11-20-howto.mp4",
-  "due": "2026-11-20T15:00:00Z",
-  "text": "How to copy my trades in 5 steps on cTrader Copy: open the account, verify, fund, start copying and set your loss limit. Full guide with screenshots at wendlingfx.com/start. #copytrading #ctrader #forex"
- },
- {
-  "id": "comingsoon",
-  "due": "2026-11-20T12:45:00Z",
-  "file": "media/wendlingfx-comingsoon.mp4",
-  "noTelegram": true,
-  "text": "Coming soon. A new live account, every trade tracked from day one. wendlingfx.com #forex #copytrading #trading"
- },
- {
-  "id": "market-2026-11-20",
-  "file": "wendlingfx-2026-11-20-market.mp4",
-  "due": "2026-11-21T13:00:00Z",
-  "text": "The week in markets, Mon 16 to Fri 20: Nasdaq -9.4%, Gold -8.9%, WTI oil -4.9%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
- },
- {
-  "id": "levels-2026-11-23",
-  "file": "wendlingfx-2026-11-23-levels.mp4",
-  "noTelegram": true,
-  "due": "2026-11-23T11:00:00Z",
-  "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
- },
- {
-  "id": "card-mindset-2026-11-23",
-  "file": "wendlingfx-mindset-2026-11-23.mp4",
-  "noTelegram": true,
-  "due": "2026-11-24T01:30:00Z",
-  "text": "A quiet day is part of the plan. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-11-24",
-  "file": "wendlingfx-mindset-2026-11-24.mp4",
-  "noTelegram": true,
-  "due": "2026-11-25T01:30:00Z",
-  "text": "The market is open every day. The setup is not. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-11-25",
-  "file": "wendlingfx-mindset-2026-11-25.mp4",
-  "noTelegram": true,
-  "due": "2026-11-26T01:30:00Z",
-  "text": "Cash is a position. Today we held it. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-11-26",
-  "file": "wendlingfx-mindset-2026-11-26.mp4",
-  "noTelegram": true,
-  "due": "2026-11-27T01:30:00Z",
-  "text": "No setup, no trade. That is the job. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-day-2026-11-27",
-  "file": "wendlingfx-day-2026-11-27.mp4",
-  "noTelegram": true,
-  "due": "2026-11-28T01:30:00Z",
-  "text": "Daily close, Nov 27: +195% on the account. 5 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
- },
- {
-  "id": "market-2026-11-27",
-  "file": "wendlingfx-2026-11-27-market.mp4",
-  "due": "2026-11-28T13:00:00Z",
-  "text": "The week in markets, Mon 23 to Fri 27: Nasdaq +5.9%, Gold +3.3%, WTI oil -0.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
- },
- {
-  "id": "story-i-changed-2026-11-28",
-  "file": "wendlingfx-story-i-changed-2026-11-28.mp4",
-  "due": "2026-11-28T17:00:00Z",
-  "text": "I failed. I felt lost. I questioned myself. I tried again. I kept going. I changed. #tradingmindset #forex #trading #discipline #copytrading"
- },
- {
-  "id": "gold-hours-2026-11-28",
-  "file": "wendlingfx-2026-11-28-gold-hours.mp4",
-  "due": "2026-11-28T22:30:00Z",
-  "text": "Best hours to trade gold (XAU/USD), New York time: London opens 3am ET, best window 8am to 12pm ET, US data at 8:30am ET. Our chart: gold's average hourly range, last 14 trading days. Save it. #xauusd #gold #forex #trading #daytrading"
- },
- {
-  "id": "story-i-changed-2027-01-11b",
-  "file": "wendlingfx-story-i-changed-2027-01-11.mp4",
-  "noTelegram": true,
-  "due": "2027-01-11T22:30:00Z",
-  "text": "I failed. I felt lost. I questioned myself. I tried again. I kept going. I changed. #tradingmindset #forex #trading #discipline #copytrading"
- },
- {
-  "id": "promo-tt-2026-11-29",
-  "file": "wendlingfx-2026-11-29-promo.mp4",
-  "noTelegram": true,
-  "due": "2026-11-29T21:00:00Z",
-  "text": "Follow the live account for free on Telegram: daily close, weekly results and short videos. Search Wendling FX on Telegram or go to t.me/wendlingfx. #forex #trading #copytrading"
- },
- {
-  "id": "levels-2026-11-30",
-  "file": "wendlingfx-2026-11-30-levels.mp4",
-  "noTelegram": true,
-  "due": "2026-11-30T11:00:00Z",
-  "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
- },
- {
-  "id": "wendlingfx-2026-11-30-diary",
-  "file": "wendlingfx-2026-11-30-diary.mp4",
-  "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-11-30T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-11-30",
-  "file": "wendlingfx-mindset-2026-11-30.mp4",
-  "noTelegram": true,
-  "due": "2026-12-01T01:30:00Z",
-  "text": "Today the plan said wait. So we waited. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-month-2026-11-01",
-  "file": "wendlingfx-month-2026-11-01.mp4",
-  "noTelegram": true,
-  "due": "2026-12-01T01:30:00Z",
-  "text": "November: +195% on the account. 5 trades closed. Verified on Myfxbook. #forex #trading #copytrading"
- },
- {
-  "id": "card-mindset-2026-12-01",
-  "file": "wendlingfx-mindset-2026-12-01.mp4",
-  "noTelegram": true,
-  "due": "2026-12-02T01:30:00Z",
-  "text": "Missing a move costs nothing. Forcing one can cost a lot. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-02-diary",
-  "file": "wendlingfx-2026-12-02-diary.mp4",
-  "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-12-02T22:00:00Z"
- },
- {
-  "id": "card-day-2026-12-02",
-  "file": "wendlingfx-day-2026-12-02.mp4",
-  "noTelegram": true,
-  "due": "2026-12-03T01:30:00Z",
-  "text": "Daily close, Dec 2: +9.3% on the account. 2 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
- },
- {
-  "id": "card-mindset-2026-12-03",
-  "file": "wendlingfx-mindset-2026-12-03.mp4",
-  "noTelegram": true,
-  "due": "2026-12-04T01:30:00Z",
-  "text": "Good traders are selective, not busy. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-04-growth",
-  "file": "wendlingfx-2026-12-04-growth.mp4",
-  "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
-  "due": "2026-12-04T22:00:00Z"
- },
- {
-  "id": "card-day-2026-12-04",
-  "file": "wendlingfx-day-2026-12-04.mp4",
-  "noTelegram": true,
-  "due": "2026-12-05T01:30:00Z",
-  "text": "Daily close, Dec 4: +1% on the account. 4 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
- },
- {
-  "id": "market-2026-12-04",
-  "file": "wendlingfx-2026-12-04-market.mp4",
-  "due": "2026-12-05T13:00:00Z",
-  "text": "The week in markets, Mon 30 to Fri 4: Bitcoin -19%, Gold +3.8%, Nasdaq +0.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
- },
- {
-  "id": "levels-2026-12-07",
-  "file": "wendlingfx-2026-12-07-levels.mp4",
-  "noTelegram": true,
-  "due": "2026-12-07T11:00:00Z",
-  "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
- },
- {
-  "id": "wendlingfx-2026-12-07-week",
-  "file": "wendlingfx-2026-12-07-week.mp4",
-  "text": "Weekly scoreboard, Nov 30 to Dec 6: +10% on the account. Every trade is public and verified on Myfxbook. #forex #trading #copytrading",
-  "due": "2026-12-07T22:00:00Z"
- },
- {
-  "id": "card-day-2026-12-07",
-  "file": "wendlingfx-day-2026-12-07.mp4",
-  "noTelegram": true,
-  "due": "2026-12-08T01:30:00Z",
-  "text": "Daily close, Dec 7: -17% on the account. 4 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
- },
- {
-  "id": "card-mindset-2026-12-08",
-  "file": "wendlingfx-mindset-2026-12-08.mp4",
-  "noTelegram": true,
-  "due": "2026-12-09T01:30:00Z",
-  "text": "Sitting out is a decision, not a mistake. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-09-diary",
-  "file": "wendlingfx-2026-12-09-diary.mp4",
-  "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-12-09T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-09",
-  "file": "wendlingfx-mindset-2026-12-09.mp4",
-  "noTelegram": true,
-  "due": "2026-12-10T01:30:00Z",
-  "text": "Not trading is also a trade. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-day-2026-12-10",
-  "file": "wendlingfx-day-2026-12-10.mp4",
-  "noTelegram": true,
-  "due": "2026-12-11T01:30:00Z",
-  "text": "Daily close, Dec 10: +189% on the account. 2 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
- },
- {
-  "id": "wendlingfx-2026-12-11-growth",
-  "file": "wendlingfx-2026-12-11-growth.mp4",
-  "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
-  "due": "2026-12-11T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-11",
-  "file": "wendlingfx-mindset-2026-12-11.mp4",
-  "noTelegram": true,
-  "due": "2026-12-12T01:30:00Z",
-  "text": "Activity is not progress. Patience is part of the method. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "market-2026-12-11",
-  "file": "wendlingfx-2026-12-11-market.mp4",
-  "due": "2026-12-12T13:00:00Z",
-  "text": "The week in markets, Mon 7 to Fri 11 Dec: WTI oil -7.6%, Dow -3.3%, Gold -1.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
- },
- {
-  "id": "promo-tt-2026-12-13",
-  "file": "wendlingfx-2026-12-13-promo.mp4",
-  "noTelegram": true,
-  "due": "2026-12-13T21:00:00Z",
-  "text": "Follow the live account for free on Telegram: daily close, weekly results and short videos. Search Wendling FX on Telegram or go to t.me/wendlingfx. #forex #trading #copytrading"
- },
- {
-  "id": "levels-2026-12-14",
-  "file": "wendlingfx-2026-12-14-levels.mp4",
-  "noTelegram": true,
-  "due": "2026-12-14T11:00:00Z",
-  "text": "Gold barely moved last week: -1.5%, stuck between 3,641 and 3,854. EUR/USD barely moved last week: -0.4%, stuck between 1.0754 and 1.0898. Calm week for Bitcoin. Range 45,507 to 51,043. Levels on the chart, not signals. #forex #gold #bitcoin #trading"
- },
- {
-  "id": "wendlingfx-2026-12-14-diary",
-  "file": "wendlingfx-2026-12-14-diary.mp4",
-  "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-12-14T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-14",
-  "file": "wendlingfx-mindset-2026-12-14.mp4",
-  "noTelegram": true,
-  "due": "2026-12-15T01:30:00Z",
-  "text": "No edge today, so no risk today. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-12-15",
-  "file": "wendlingfx-mindset-2026-12-15.mp4",
-  "noTelegram": true,
-  "due": "2026-12-16T01:30:00Z",
-  "text": "Flat is a position too. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-16-diary",
-  "file": "wendlingfx-2026-12-16-diary.mp4",
-  "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-12-16T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-16",
-  "file": "wendlingfx-mindset-2026-12-16.mp4",
-  "noTelegram": true,
-  "due": "2026-12-17T01:30:00Z",
-  "text": "Waiting for the right setup is a skill. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-12-17",
-  "file": "wendlingfx-mindset-2026-12-17.mp4",
-  "noTelegram": true,
-  "due": "2026-12-18T01:30:00Z",
-  "text": "Discipline looks boring from the outside. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-18-growth",
-  "file": "wendlingfx-2026-12-18-growth.mp4",
-  "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
-  "due": "2026-12-18T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-18",
-  "file": "wendlingfx-mindset-2026-12-18.mp4",
-  "noTelegram": true,
-  "due": "2026-12-19T01:30:00Z",
-  "text": "Most bad trades start with not wanting to wait. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-21-week",
-  "file": "wendlingfx-2026-12-21-week.mp4",
-  "text": "Weekly scoreboard, Nov 30 to Dec 6: +10% on the account. Every trade is public and verified on Myfxbook. #forex #trading #copytrading",
-  "due": "2026-12-21T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-21",
-  "file": "wendlingfx-mindset-2026-12-21.mp4",
-  "noTelegram": true,
-  "due": "2026-12-22T01:30:00Z",
-  "text": "Some days the best trade is the one you skip. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-12-22",
-  "file": "wendlingfx-mindset-2026-12-22.mp4",
-  "noTelegram": true,
-  "due": "2026-12-23T01:30:00Z",
-  "text": "Doing nothing on purpose is still doing the work. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-23-diary",
-  "file": "wendlingfx-2026-12-23-diary.mp4",
-  "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
-  "due": "2026-12-23T22:00:00Z"
- },
- {
-  "id": "card-mindset-2026-12-23",
-  "file": "wendlingfx-mindset-2026-12-23.mp4",
-  "noTelegram": true,
-  "due": "2026-12-24T01:30:00Z",
-  "text": "Patience is a position, not a pause. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "card-mindset-2026-12-24",
-  "file": "wendlingfx-mindset-2026-12-24.mp4",
-  "noTelegram": true,
-  "due": "2026-12-25T01:30:00Z",
-  "text": "Good traders are selective, not busy. No trades today. #tradingmindset #forex #discipline"
- },
- {
-  "id": "wendlingfx-2026-12-25-growth",
-  "file": "wendlingfx-2026-12-25-growth.mp4",
-  "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
-  "due": "2026-12-25T22:00:00Z"
- }
+  {
+    "id": "v02",
+    "file": "wendlingfx-video02.mp4",
+    "text": "How copy trading works on cTrader: it runs on their servers, sizes to your account, you set your own loss limit, the fee is only on new profit, and you can stop anytime. #copytrading #ctrader #forex #trading",
+    "due": "2026-11-19T22:00:00Z"
+  },
+  {
+    "id": "v01b",
+    "file": "wendlingfx-video01b.mp4",
+    "text": "Live forex account. Every closed trade, wins and losses, in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-11-19T16:00:00Z"
+  },
+  {
+    "id": "v02b",
+    "file": "wendlingfx-video02b.mp4",
+    "replaces": "v02",
+    "text": "How copy trading works on cTrader: it runs on their servers, sizes to your account, you set your own loss limit, the fee is only on new profit, and you can stop anytime. #copytrading #ctrader #forex #trading",
+    "due": "2026-11-19T22:00:00Z"
+  },
+  {
+    "id": "card-day-2026-11-18",
+    "images": [
+      "media/cards/wendlingfx-day-2026-11-18.png"
+    ],
+    "due": "2026-11-19T12:30:00Z",
+    "text": "Daily close, Nov 18: +65% on the account. 12 trades closed, losses included. Verified on Myfxbook. #forex #trading #dailyclose"
+  },
+  {
+    "id": "howto-1",
+    "file": "wendlingfx-2026-11-20-howto.mp4",
+    "due": "2026-11-20T15:00:00Z",
+    "text": "How to copy my trades in 5 steps on cTrader Copy: open the account, verify, fund, start copying and set your loss limit. Full guide with screenshots at wendlingfx.com/start. #copytrading #ctrader #forex"
+  },
+  {
+    "id": "comingsoon",
+    "due": "2026-11-20T12:45:00Z",
+    "file": "media/wendlingfx-comingsoon.mp4",
+    "noTelegram": true,
+    "text": "Coming soon. A new live account, every trade tracked from day one. wendlingfx.com #forex #copytrading #trading"
+  },
+  {
+    "id": "market-2026-11-20",
+    "file": "wendlingfx-2026-11-20-market.mp4",
+    "due": "2026-11-21T13:00:00Z",
+    "text": "The week in markets, Mon 16 to Fri 20: Nasdaq -9.4%, Gold -8.9%, WTI oil -4.9%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
+  },
+  {
+    "id": "levels-2026-11-23",
+    "file": "wendlingfx-2026-11-23-levels.mp4",
+    "noTelegram": true,
+    "due": "2026-11-23T11:00:00Z",
+    "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
+  },
+  {
+    "id": "card-mindset-2026-11-23",
+    "file": "wendlingfx-mindset-2026-11-23.mp4",
+    "noTelegram": true,
+    "due": "2026-11-24T01:30:00Z",
+    "text": "A quiet day is part of the plan. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-11-24",
+    "file": "wendlingfx-mindset-2026-11-24.mp4",
+    "noTelegram": true,
+    "due": "2026-11-25T01:30:00Z",
+    "text": "The market is open every day. The setup is not. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-11-25",
+    "file": "wendlingfx-mindset-2026-11-25.mp4",
+    "noTelegram": true,
+    "due": "2026-11-26T01:30:00Z",
+    "text": "Cash is a position. Today we held it. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-11-26",
+    "file": "wendlingfx-mindset-2026-11-26.mp4",
+    "noTelegram": true,
+    "due": "2026-11-27T01:30:00Z",
+    "text": "No setup, no trade. That is the job. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-day-2026-11-27",
+    "file": "wendlingfx-day-2026-11-27.mp4",
+    "noTelegram": true,
+    "due": "2026-11-28T01:30:00Z",
+    "text": "Daily close, Nov 27: +195% on the account. 5 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
+  },
+  {
+    "id": "market-2026-11-27",
+    "file": "wendlingfx-2026-11-27-market.mp4",
+    "due": "2026-11-28T13:00:00Z",
+    "text": "The week in markets, Mon 23 to Fri 27: Nasdaq +5.9%, Gold +3.3%, WTI oil -0.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
+  },
+  {
+    "id": "story-i-changed-2026-11-28",
+    "file": "wendlingfx-story-i-changed-2026-11-28.mp4",
+    "due": "2026-11-28T17:00:00Z",
+    "text": "I failed. I felt lost. I questioned myself. I tried again. I kept going. I changed. #tradingmindset #forex #trading #discipline #copytrading"
+  },
+  {
+    "id": "gold-hours-2026-11-28",
+    "file": "wendlingfx-2026-11-28-gold-hours.mp4",
+    "due": "2026-11-28T22:30:00Z",
+    "text": "Best hours to trade gold (XAU/USD), New York time: London opens 3am ET, best window 8am to 12pm ET, US data at 8:30am ET. Our chart: gold's average hourly range, last 14 trading days. Save it. #xauusd #gold #forex #trading #daytrading"
+  },
+  {
+    "id": "story-i-changed-2027-01-11b",
+    "file": "wendlingfx-story-i-changed-2027-01-11.mp4",
+    "noTelegram": true,
+    "due": "2027-01-11T22:30:00Z",
+    "text": "I failed. I felt lost. I questioned myself. I tried again. I kept going. I changed. #tradingmindset #forex #trading #discipline #copytrading"
+  },
+  {
+    "id": "promo-tt-2026-11-29",
+    "file": "wendlingfx-2026-11-29-promo.mp4",
+    "noTelegram": true,
+    "due": "2026-11-29T21:00:00Z",
+    "text": "Follow the live account for free on Telegram: daily close, weekly results and short videos. Search Wendling FX on Telegram or go to t.me/wendlingfx. #forex #trading #copytrading"
+  },
+  {
+    "id": "levels-2026-11-30",
+    "file": "wendlingfx-2026-11-30-levels.mp4",
+    "noTelegram": true,
+    "due": "2026-11-30T11:00:00Z",
+    "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
+  },
+  {
+    "id": "wendlingfx-2026-11-30-diary",
+    "file": "wendlingfx-2026-11-30-diary.mp4",
+    "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-11-30T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-11-30",
+    "file": "wendlingfx-mindset-2026-11-30.mp4",
+    "noTelegram": true,
+    "due": "2026-12-01T01:30:00Z",
+    "text": "Today the plan said wait. So we waited. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-month-2026-11-01",
+    "file": "wendlingfx-month-2026-11-01.mp4",
+    "noTelegram": true,
+    "due": "2026-12-01T01:30:00Z",
+    "text": "November: +195% on the account. 5 trades closed. Verified on Myfxbook. #forex #trading #copytrading"
+  },
+  {
+    "id": "card-mindset-2026-12-01",
+    "file": "wendlingfx-mindset-2026-12-01.mp4",
+    "noTelegram": true,
+    "due": "2026-12-02T01:30:00Z",
+    "text": "Missing a move costs nothing. Forcing one can cost a lot. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-02-diary",
+    "file": "wendlingfx-2026-12-02-diary.mp4",
+    "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-12-02T22:00:00Z"
+  },
+  {
+    "id": "card-day-2026-12-02",
+    "file": "wendlingfx-day-2026-12-02.mp4",
+    "noTelegram": true,
+    "due": "2026-12-03T01:30:00Z",
+    "text": "Daily close, Dec 2: +9.3% on the account. 2 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
+  },
+  {
+    "id": "card-mindset-2026-12-03",
+    "file": "wendlingfx-mindset-2026-12-03.mp4",
+    "noTelegram": true,
+    "due": "2026-12-04T01:30:00Z",
+    "text": "Good traders are selective, not busy. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-04-growth",
+    "file": "wendlingfx-2026-12-04-growth.mp4",
+    "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
+    "due": "2026-12-04T22:00:00Z"
+  },
+  {
+    "id": "card-day-2026-12-04",
+    "file": "wendlingfx-day-2026-12-04.mp4",
+    "noTelegram": true,
+    "due": "2026-12-05T01:30:00Z",
+    "text": "Daily close, Dec 4: +1% on the account. 4 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
+  },
+  {
+    "id": "market-2026-12-04",
+    "file": "wendlingfx-2026-12-04-market.mp4",
+    "due": "2026-12-05T13:00:00Z",
+    "text": "The week in markets, Mon 30 to Fri 4: Bitcoin -19%, Gold +3.8%, Nasdaq +0.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
+  },
+  {
+    "id": "levels-2026-12-07",
+    "file": "wendlingfx-2026-12-07-levels.mp4",
+    "noTelegram": true,
+    "due": "2026-12-07T11:00:00Z",
+    "text": "Levels on the chart this week: XAUUSD, EURUSD, BTCUSD. Last week high and low, yesterday high and low, week open. #forex #gold #eurusd #trading"
+  },
+  {
+    "id": "wendlingfx-2026-12-07-week",
+    "file": "wendlingfx-2026-12-07-week.mp4",
+    "text": "Weekly scoreboard, Nov 30 to Dec 6: +10% on the account. Every trade is public and verified on Myfxbook. #forex #trading #copytrading",
+    "due": "2026-12-07T22:00:00Z"
+  },
+  {
+    "id": "card-day-2026-12-07",
+    "file": "wendlingfx-day-2026-12-07.mp4",
+    "noTelegram": true,
+    "due": "2026-12-08T01:30:00Z",
+    "text": "Daily close, Dec 7: -17% on the account. 4 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
+  },
+  {
+    "id": "card-mindset-2026-12-08",
+    "file": "wendlingfx-mindset-2026-12-08.mp4",
+    "noTelegram": true,
+    "due": "2026-12-09T01:30:00Z",
+    "text": "Sitting out is a decision, not a mistake. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-09-diary",
+    "file": "wendlingfx-2026-12-09-diary.mp4",
+    "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-12-09T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-09",
+    "file": "wendlingfx-mindset-2026-12-09.mp4",
+    "noTelegram": true,
+    "due": "2026-12-10T01:30:00Z",
+    "text": "Not trading is also a trade. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-day-2026-12-10",
+    "file": "wendlingfx-day-2026-12-10.mp4",
+    "noTelegram": true,
+    "due": "2026-12-11T01:30:00Z",
+    "text": "Daily close, Dec 10: +189% on the account. 2 trades closed. Verified on Myfxbook. #forex #trading #dailyclose"
+  },
+  {
+    "id": "wendlingfx-2026-12-11-growth",
+    "file": "wendlingfx-2026-12-11-growth.mp4",
+    "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
+    "due": "2026-12-11T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-11",
+    "file": "wendlingfx-mindset-2026-12-11.mp4",
+    "noTelegram": true,
+    "due": "2026-12-12T01:30:00Z",
+    "text": "Activity is not progress. Patience is part of the method. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "market-2026-12-11",
+    "file": "wendlingfx-2026-12-11-market.mp4",
+    "due": "2026-12-12T13:00:00Z",
+    "text": "The week in markets, Mon 7 to Fri 11 Dec: WTI oil -7.6%, Dow -3.3%, Gold -1.7%. Full notes at wendlingfx.com/blog. #forex #gold #markets #trading"
+  },
+  {
+    "id": "promo-tt-2026-12-13",
+    "file": "wendlingfx-2026-12-13-promo.mp4",
+    "noTelegram": true,
+    "due": "2026-12-13T21:00:00Z",
+    "text": "Follow the live account for free on Telegram: daily close, weekly results and short videos. Search Wendling FX on Telegram or go to t.me/wendlingfx. #forex #trading #copytrading"
+  },
+  {
+    "id": "levels-2026-12-14",
+    "file": "wendlingfx-2026-12-14-levels.mp4",
+    "noTelegram": true,
+    "due": "2026-12-14T11:00:00Z",
+    "text": "Gold barely moved last week: -1.5%, stuck between 3,641 and 3,854. EUR/USD barely moved last week: -0.4%, stuck between 1.0754 and 1.0898. Calm week for Bitcoin. Range 45,507 to 51,043. Levels on the chart, not signals. #forex #gold #bitcoin #trading"
+  },
+  {
+    "id": "wendlingfx-2026-12-14-diary",
+    "file": "wendlingfx-2026-12-14-diary.mp4",
+    "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-12-14T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-14",
+    "file": "wendlingfx-mindset-2026-12-14.mp4",
+    "noTelegram": true,
+    "due": "2026-12-15T01:30:00Z",
+    "text": "No edge today, so no risk today. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-12-15",
+    "file": "wendlingfx-mindset-2026-12-15.mp4",
+    "noTelegram": true,
+    "due": "2026-12-16T01:30:00Z",
+    "text": "Flat is a position too. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-16-diary",
+    "file": "wendlingfx-2026-12-16-diary.mp4",
+    "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-12-16T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-16",
+    "file": "wendlingfx-mindset-2026-12-16.mp4",
+    "noTelegram": true,
+    "due": "2026-12-17T01:30:00Z",
+    "text": "Waiting for the right setup is a skill. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-12-17",
+    "file": "wendlingfx-mindset-2026-12-17.mp4",
+    "noTelegram": true,
+    "due": "2026-12-18T01:30:00Z",
+    "text": "Discipline looks boring from the outside. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-18-growth",
+    "file": "wendlingfx-2026-12-18-growth.mp4",
+    "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
+    "due": "2026-12-18T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-18",
+    "file": "wendlingfx-mindset-2026-12-18.mp4",
+    "noTelegram": true,
+    "due": "2026-12-19T01:30:00Z",
+    "text": "Most bad trades start with not wanting to wait. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-21-week",
+    "file": "wendlingfx-2026-12-21-week.mp4",
+    "text": "Weekly scoreboard, Nov 30 to Dec 6: +10% on the account. Every trade is public and verified on Myfxbook. #forex #trading #copytrading",
+    "due": "2026-12-21T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-21",
+    "file": "wendlingfx-mindset-2026-12-21.mp4",
+    "noTelegram": true,
+    "due": "2026-12-22T01:30:00Z",
+    "text": "Some days the best trade is the one you skip. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-12-22",
+    "file": "wendlingfx-mindset-2026-12-22.mp4",
+    "noTelegram": true,
+    "due": "2026-12-23T01:30:00Z",
+    "text": "Doing nothing on purpose is still doing the work. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-23-diary",
+    "file": "wendlingfx-2026-12-23-diary.mp4",
+    "text": "Live forex account. Latest closed trades in % of the account. Verified on Myfxbook. #forex #xauusd #eurusd #trading",
+    "due": "2026-12-23T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-23",
+    "file": "wendlingfx-mindset-2026-12-23.mp4",
+    "noTelegram": true,
+    "due": "2026-12-24T01:30:00Z",
+    "text": "Patience is a position, not a pause. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "card-mindset-2026-12-24",
+    "file": "wendlingfx-mindset-2026-12-24.mp4",
+    "noTelegram": true,
+    "due": "2026-12-25T01:30:00Z",
+    "text": "Good traders are selective, not busy. No trades today. #tradingmindset #forex #discipline"
+  },
+  {
+    "id": "wendlingfx-2026-12-25-growth",
+    "file": "wendlingfx-2026-12-25-growth.mp4",
+    "text": "Account growth: one point per closed trade. Verified on Myfxbook. #forex #trading #copytrading",
+    "due": "2026-12-25T22:00:00Z"
+  },
+  {
+    "id": "card-mindset-2026-12-25",
+    "file": "wendlingfx-mindset-2026-12-25.mp4",
+    "noTelegram": true,
+    "due": "2026-12-26T01:30:00Z",
+    "text": "Missing a move costs nothing. Forcing one can cost a lot. No trades today. #tradingmindset #forex #discipline"
+  }
 ]
