@@ -388,5 +388,11 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-mindset-2026-12-25.png",
     "caption": "Missing a move costs nothing. Forcing one can cost a lot.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
+  },
+  {
+    "id": "promo-tg-2026-12-27",
+    "due": "2026-12-27T21:00:00Z",
+    "type": "text",
+    "caption": "Short videos of the account every week on TikTok: https://www.tiktok.com/@wendling.fx"
   }
 ]
