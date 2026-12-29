@@ -394,5 +394,12 @@
     "due": "2026-12-27T21:00:00Z",
     "type": "text",
     "caption": "Short videos of the account every week on TikTok: https://www.tiktok.com/@wendling.fx"
+  },
+  {
+    "id": "card-mindset-2026-12-28",
+    "due": "2026-12-29T00:34:01Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-mindset-2026-12-28.png",
+    "caption": "No edge today, so no risk today.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
   }
 ]
