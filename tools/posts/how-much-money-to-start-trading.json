@@ -1,0 +1,96 @@
+{
+ "slug": "how-much-money-to-start-trading",
+ "title": "How much money do you need to start trading?",
+ "dek": "There is no magic number. The right first deposit is the one that lets you size properly and trade without fear.",
+ "date": "2026-12-29",
+ "image": "site/blog/how-much-money-to-start-trading/chart.png",
+ "image_alt": "Comparison board of three starting points: an account too small to size properly, a middle ground with room to risk 1% or less, and money you need, where pressure drives the decisions",
+ "photo": {
+  "image": "site/blog/how-much-money-to-start-trading/photo.jpg",
+  "alt": "A calculator resting on printed charts on a desk, with a notebook, a keyboard and a laptop on a stand in the background",
+  "credit": "Jakub Żerdzicki",
+  "credit_url": "https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-table-next-to-a-laptop-8wLZi9OhsWU",
+  "image_url": "blog/how-much-money-to-start-trading/photo.jpg"
+ },
+ "figures": [
+  {
+   "image": "site/blog/how-much-money-to-start-trading/fig2.png",
+   "after": 3,
+   "alt": "Bar chart: consecutive losses before the balance halves. 139 at 0.5% risk per trade, 69 at 1%, 35 at 2%, 23 at 3%, 14 at 5% and 7 at 10%",
+   "image_url": "blog/how-much-money-to-start-trading/fig2.png"
+  },
+  {
+   "image": "site/blog/how-much-money-to-start-trading/fig3.png",
+   "after": 4,
+   "alt": "Bar chart: monthly return needed to make $5,000 a month. 333% on $1,500, 100% on $5,000, 50% on $10,000, 20% on $25,000, 10% on $50,000 and 5% on $100,000",
+   "image_url": "blog/how-much-money-to-start-trading/fig3.png"
+  }
+ ],
+ "sections": [
+  {
+   "h": "",
+   "p": [
+    "It is one of the first questions every new trader asks, and the honest answer is unsatisfying: there is no fixed minimum. What you need depends on how you trade, what you expect from it, and how much financial and emotional pressure you put on the account.",
+    "The trade-offs matter more than the number."
+   ]
+  },
+  {
+   "h": "No minimum, only trade-offs",
+   "p": [
+    "Fusion Markets notes that many traders start with somewhere between a few hundred and a few thousand dollars. Both ends work. They just cost different things.",
+    "A few hundred dollars gets you into the real market: real fills, real spreads, real emotions. The price is flexibility. Position sizing gets tight, margin runs out quickly, and the temptation to push leverage to make the account feel worthwhile is constant.",
+    "For more room to manage risk, Fusion points to a balance closer to $1,000 to $5,000. It is not a rule. It is the range where stops can sit where they belong instead of where the balance forces them."
+   ]
+  },
+  {
+   "h": "Your style changes the number",
+   "p": [
+    "Scalping and intraday trading tend to need more capital. Stops are tight, trades are frequent, and costs add up fast against a small balance.",
+    "Swing trading can work with less. Stops are wider and trades fewer, so costs weigh less. Longer position trades can push the requirement back up, because the account has to carry open risk for weeks."
+   ]
+  },
+  {
+   "h": "Risk per trade beats account size",
+   "p": [
+    "Fusion's example makes the point well: $2,000 risking 1% per trade is in better shape than $20,000 risking 10%. The bigger account is the more fragile one.",
+    "The chart below shows why. At 1% risk per trade it takes 69 losses in a row to cut the balance in half. At 10% it takes seven. A bad week can do that. If the maths of losses is new to you, [drawdown maths](/blog/drawdown-maths-why-losses-cost-more-than-they-look/) explains why getting back from a deep hole is so much harder than falling into it.",
+    "Sizing, stops and staying calm decide whether you survive a losing run. The balance only decides how big the numbers look."
+   ]
+  },
+  {
+   "h": "Think in percent, not in dollars",
+   "p": [
+    "Small accounts have a psychological trap. A 5% gain on a few hundred dollars feels like nothing, so people size up to make it feel real. That is how small accounts get blown.",
+    "Measure everything in percent. Fusion's example: to make $5,000 a month on a $1,500 account you would need about 333% a month, which is not a plan, it is a lottery ticket. The same income on $100,000 needs 5% a month, still a demanding number.",
+    "Our guide on [how to size a trade](/blog/how-to-size-a-trade-with-the-fusion-calculators/) shows how to turn a percentage risk into a lot size before you click."
+   ]
+  },
+  {
+   "h": "Too much pressure is its own risk",
+   "p": [
+    "The opposite mistake is trading money you cannot afford to lose. Every swing becomes personal. Entries get rushed, winners get closed early, and valid setups get skipped out of fear. Fusion calls the right amount a sweet spot, and it sits in the middle: enough that losses matter, not so much that they decide for you."
+   ]
+  },
+  {
+   "h": "The first deposit is a starting point",
+   "p": [
+    "Your first deposit is not your final account size. Many traders grow through compounding, regular additions, or outside capital later.",
+    "A sensible first deposit is enough to manage risk properly, small enough to trade without financial stress, and large enough to stay in the game while you learn. The [seven mistakes](/blog/seven-trading-mistakes/) we see most often start with trading too big for the account."
+   ]
+  },
+  {
+   "h": "If you copy a strategy instead",
+   "p": [
+    "The same logic applies when you copy a trader. Most copy services scale each trade to your balance, so the percentage risk should match the strategy you follow. On a very small balance, the smallest lot your broker allows can be larger than a proportional copy, which means you carry more risk than the strategy does. Check how your copier sizes trades, what the minimum lot is, and what happens to your account in a drawdown like the ones above before you fund it. Past results of any strategy do not guarantee future ones."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Based on: How Much Money Do You Need to Start Trading? (Fusion Markets)",
+   "url": "https://fusionmarkets.com/posts/how-much-money-to-trade"
+  }
+ ],
+ "image_url": "blog/how-much-money-to-start-trading/photo.jpg",
+ "chart_url": "blog/how-much-money-to-start-trading/chart.png"
+}
