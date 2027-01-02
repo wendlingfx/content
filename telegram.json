@@ -435,5 +435,12 @@
     "type": "photo",
     "file": "media/cards/wendlingfx-month-2026-12-01.png",
     "caption": "December: +238% on the account. 13 trades closed.\n\nVerified record: wendlingfx.com"
+  },
+  {
+    "id": "card-mindset-2027-01-01",
+    "due": "2027-01-02T00:33:43Z",
+    "type": "photo",
+    "file": "media/cards/wendlingfx-mindset-2027-01-01.png",
+    "caption": "Patience is a position, not a pause.\n\nNo trades today. Every trade on the account is public: wendlingfx.com"
   }
 ]
